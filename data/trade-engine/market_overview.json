@@ -1,16 +1,27 @@
 {
-  "exported_at": "2026-11-27T07:00:01.978844+00:00",
+  "exported_at": "2026-11-30T07:00:00.950634+00:00",
   "market_daily": [
+    {
+      "date": "20261130",
+      "kospi_change": 6.21,
+      "kosdaq_change": 3.89,
+      "foreign_net": 28858.0,
+      "institution_net": -10349.0,
+      "individual_net": -27057.0,
+      "hot_theme_count": 0,
+      "momentum_count": 0,
+      "crash_count": 0
+    },
     {
       "date": "20261127",
       "kospi_change": 4.34,
       "kosdaq_change": 8.13,
-      "foreign_net": 11317.0,
-      "institution_net": 2365.0,
-      "individual_net": -17788.0,
-      "hot_theme_count": 0,
-      "momentum_count": 0,
-      "crash_count": 0
+      "foreign_net": 11567.0,
+      "institution_net": 2357.0,
+      "individual_net": -18014.0,
+      "hot_theme_count": 207,
+      "momentum_count": 60,
+      "crash_count": 60
     },
     {
       "date": "20261126",
@@ -99,29 +110,18 @@
       "hot_theme_count": 0,
       "momentum_count": 60,
       "crash_count": 60
-    },
-    {
-      "date": "20261116",
-      "kospi_change": -3.59,
-      "kosdaq_change": -4.86,
-      "foreign_net": -13596.0,
-      "institution_net": -4654.0,
-      "individual_net": 13301.0,
-      "hot_theme_count": 1,
-      "momentum_count": 60,
-      "crash_count": 60
     }
   ],
   "headlines": [
-    "코스피 4.34% 급등해 4900선 회복…코스닥 8%대 폭등",
-    "'오늘 증시'",
-    "코스피 4.3% 상승 4,900선 회복",
-    "'오늘 증시'",
-    "'오늘 증시'",
-    "코스피-코스닥, 상승 마감",
-    "외국인 순매수에 국내 증시 훈풍",
-    "코스피-코스닥, 상승 마감",
-    "증안펀드 기대감에 코스피 4%↑…코스닥 8% 뛰며 700 회복",
-    "외국인 순매수에 상승 마감한 코스피·코스닥"
+    "코스피, 증안펀드 기대감에 '5천피' 탈환",
+    "외국인 '3개월여만 최대' 2.8조 순매수…삼전닉스, 7∼11% 급등(종합)",
+    "코스피, 증안펀드 기대감에 '5천피' 탈환",
+    "코스피, 증안펀드 기대감에 '5천피' 탈환",
+    "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환",
+    "코스피, 증안펀드 기대감에 6.2% 급등…'5천피' 탈환",
+    "[속보]거래소 이어 금융투자협회도 해킹…16명 개인정보 유출",
+    "“7년 만에 LTE 꼬리표 뗐다”…통신 3사, ‘진짜 5G’ 전국망 대전 본격화",
+    "[오늘의증시] '20조 증안펀드'에 삼전닉스 날았다…코스피 5200선 돌파",
+    "증시 상승, 원달러 환율 하락"
   ]
 }

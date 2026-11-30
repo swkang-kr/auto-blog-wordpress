@@ -1,36 +1,36 @@
 {
-  "exported_at": "2026-11-27T07:00:00.723868+00:00",
+  "exported_at": "2026-11-30T07:00:00.729976+00:00",
   "holdings": [
     {
-      "stock_code": "MU",
-      "stock_name": "MU",
+      "stock_code": "TSLA",
+      "stock_name": "TSLA",
       "quantity": 1,
-      "avg_price": 549.23,
-      "current_price": 603.67,
-      "unrealized_pnl": 54.44,
-      "unrealized_pnl_rate": 9.9121,
+      "avg_price": 390.8999,
+      "current_price": 399.06,
+      "unrealized_pnl": 8.16,
+      "unrealized_pnl_rate": 2.0875,
       "strategy": "US_SWING",
-      "entry_date": "2026-11-25T16:44:15.017562"
+      "entry_date": "2026-11-27T14:41:15.187363"
     },
     {
-      "stock_code": "JPM",
-      "stock_name": "JPM",
+      "stock_code": "AAPL",
+      "stock_name": "AAPL",
       "quantity": 1,
-      "avg_price": 318.9,
-      "current_price": 317.55,
-      "unrealized_pnl": -1.35,
-      "unrealized_pnl_rate": -0.4233,
+      "avg_price": 357.65,
+      "current_price": 357.7,
+      "unrealized_pnl": 0.05,
+      "unrealized_pnl_rate": 0.014,
       "strategy": "US_SWING",
-      "entry_date": "2026-11-19T17:02:24.752863"
+      "entry_date": "2026-11-27T14:35:14.734361"
     },
     {
       "stock_code": "GOOGL",
       "stock_name": "GOOGL",
       "quantity": 1,
       "avg_price": 280.58,
-      "current_price": 273.15,
-      "unrealized_pnl": -7.43,
-      "unrealized_pnl_rate": -2.6481,
+      "current_price": 273.78,
+      "unrealized_pnl": -6.8,
+      "unrealized_pnl_rate": -2.4236,
       "strategy": "US_SWING",
       "entry_date": "2026-11-23T14:58:17.125911"
     }
