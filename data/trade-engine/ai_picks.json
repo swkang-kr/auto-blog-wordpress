@@ -1,62 +1,62 @@
 {
-  "exported_at": "2026-11-30T07:00:01.272149+00:00",
-  "total_candidates": 5,
-  "total_holdings": 3,
+  "exported_at": "2026-12-01T07:00:01.360402+00:00",
+  "total_candidates": 6,
+  "total_holdings": 4,
   "candidates": [
     {
-      "stock_code": "307950",
-      "stock_name": "현대오토에버",
-      "sector": "",
-      "signal_count": 8,
-      "avg_confidence": 0.75,
+      "stock_code": "036930",
+      "stock_name": "주성엔지니어링",
+      "sector": "반도체와반도체장비",
+      "signal_count": 7,
+      "avg_confidence": 0.5,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price_at_signal": 0,
-      "signal_time": "2026-11-30T06:03:25.200454",
+      "signal_time": "2026-12-01T06:04:18.197739",
+      "status": "매수 시그널"
+    },
+    {
+      "stock_code": "005940",
+      "stock_name": "NH투자증권",
+      "sector": "증권",
+      "signal_count": 7,
+      "avg_confidence": 0.6666999999999998,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
+      "price_at_signal": 0,
+      "signal_time": "2026-12-01T06:04:18.197730",
       "status": "매수 시그널"
     },
     {
       "stock_code": "006800",
       "stock_name": "미래에셋증권",
       "sector": "증권",
-      "signal_count": 8,
-      "avg_confidence": 0.9166999999999998,
+      "signal_count": 7,
+      "avg_confidence": 0.6666999999999998,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.6x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price_at_signal": 0,
-      "signal_time": "2026-11-30T06:03:25.200451",
+      "signal_time": "2026-12-01T06:04:18.197718",
       "status": "매수 시그널"
     },
     {
-      "stock_code": "039490",
-      "stock_name": "키움증권",
-      "sector": "",
+      "stock_code": "086790",
+      "stock_name": "하나금융지주",
+      "sector": "은행",
       "signal_count": 7,
       "avg_confidence": 1.0,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(70) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+8.4%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.4%) | 디커플링모멘텀",
       "price_at_signal": 0,
-      "signal_time": "2026-11-30T06:04:19.063636",
-      "status": "매수 시그널"
-    },
-    {
-      "stock_code": "277810",
-      "stock_name": "레인보우로보틱스",
-      "sector": "기계",
-      "signal_count": 7,
-      "avg_confidence": 1.0,
-      "strategies": [
-        "RSI+MACD(swing)"
-      ],
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(75) | 거래량2.9x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+6.2%vsKOSPI+4.8%) | 디커플링모멘텀",
-      "price_at_signal": 0,
-      "signal_time": "2026-11-30T06:04:19.063610",
+      "signal_time": "2026-12-01T06:04:18.197692",
       "status": "매수 시그널"
     },
     {
@@ -70,18 +70,23 @@
       "price_at_signal": 0,
       "signal_time": "2026-11-05T15:25:00.007767+09:00",
       "status": "장중 워치리스트"
+    },
+    {
+      "stock_code": "000660",
+      "stock_name": "SK하이닉스",
+      "sector": "반도체",
+      "signal_count": 2,
+      "avg_confidence": 0.5,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(53) | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+2.4%vsKOSPI+1.2%) | 디커플링모멘텀",
+      "price_at_signal": 0,
+      "signal_time": "2026-12-01T06:09:18.849935",
+      "status": "매수 시그널"
     }
   ],
   "holdings": [
-    {
-      "stock_code": "TSLA",
-      "stock_name": "TSLA",
-      "quantity": 1,
-      "avg_price": 390.8999,
-      "strategy": "US_SWING",
-      "entry_date": "2026-11-27",
-      "status": "보유 중"
-    },
     {
       "stock_code": "AAPL",
       "stock_name": "AAPL",
@@ -98,6 +103,24 @@
       "avg_price": 280.58,
       "strategy": "US_SWING",
       "entry_date": "2026-11-23",
+      "status": "보유 중"
+    },
+    {
+      "stock_code": "NVDA",
+      "stock_name": "NVDA",
+      "quantity": 3,
+      "avg_price": 148.33,
+      "strategy": "US_SWING",
+      "entry_date": "2026-11-30",
+      "status": "보유 중"
+    },
+    {
+      "stock_code": "TSM",
+      "stock_name": "TSM",
+      "quantity": 1,
+      "avg_price": 367.32,
+      "strategy": "US_SWING",
+      "entry_date": "2026-11-30",
       "status": "보유 중"
     }
   ]

@@ -1,505 +1,505 @@
 {
-  "exported_at": "2026-11-30T07:00:00.705871+00:00",
+  "exported_at": "2026-12-01T07:00:00.675933+00:00",
   "signals": [
     {
-      "stock_code": "307950",
+      "stock_code": "277810",
+      "stock_name": "",
+      "strategy": "RSI+MACD(swing)",
+      "signal_type": "sell",
+      "confidence": 0.7667,
+      "reason": "RSI과매수(77)",
+      "price": 0,
+      "created_at": "2026-12-01T06:10:22.130943"
+    },
+    {
+      "stock_code": "036930",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.75,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
+      "confidence": 0.5,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:10:28.422556"
+      "created_at": "2026-12-01T06:10:22.130941"
+    },
+    {
+      "stock_code": "000660",
+      "stock_name": "",
+      "strategy": "RSI+MACD(swing)",
+      "signal_type": "buy",
+      "confidence": 0.5,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(53) | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+2.4%vsKOSPI+1.2%) | 디커플링모멘텀",
+      "price": 0,
+      "created_at": "2026-12-01T06:10:22.130939"
+    },
+    {
+      "stock_code": "005940",
+      "stock_name": "",
+      "strategy": "RSI+MACD(swing)",
+      "signal_type": "buy",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
+      "price": 0,
+      "created_at": "2026-12-01T06:10:22.130937"
     },
     {
       "stock_code": "006800",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.9167,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.6x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:10:28.422548"
+      "created_at": "2026-12-01T06:10:22.130935"
     },
     {
-      "stock_code": "039490",
+      "stock_code": "086790",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
       "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(70) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+8.4%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.2%) | 디커플링모멘텀",
       "price": 0,
-      "created_at": "2026-11-30T06:10:28.422537"
+      "created_at": "2026-12-01T06:10:22.130928"
     },
     {
       "stock_code": "277810",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(75) | 거래량2.9x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+6.2%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "signal_type": "sell",
+      "confidence": 0.7667,
+      "reason": "RSI과매수(77)",
       "price": 0,
-      "created_at": "2026-11-30T06:10:28.422511"
+      "created_at": "2026-12-01T06:09:18.849954"
     },
     {
-      "stock_code": "307950",
+      "stock_code": "036930",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.75,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
+      "confidence": 0.5,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:09:20.733560"
+      "created_at": "2026-12-01T06:09:18.849945"
+    },
+    {
+      "stock_code": "000660",
+      "stock_name": "",
+      "strategy": "RSI+MACD(swing)",
+      "signal_type": "buy",
+      "confidence": 0.5,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(53) | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+2.4%vsKOSPI+1.2%) | 디커플링모멘텀",
+      "price": 0,
+      "created_at": "2026-12-01T06:09:18.849935"
+    },
+    {
+      "stock_code": "005940",
+      "stock_name": "",
+      "strategy": "RSI+MACD(swing)",
+      "signal_type": "buy",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
+      "price": 0,
+      "created_at": "2026-12-01T06:09:18.849925"
     },
     {
       "stock_code": "006800",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.9167,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.6x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:09:20.733558"
+      "created_at": "2026-12-01T06:09:18.849913"
     },
     {
-      "stock_code": "039490",
+      "stock_code": "086790",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
       "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(70) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+8.4%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.2%) | 디커플링모멘텀",
       "price": 0,
-      "created_at": "2026-11-30T06:09:20.733556"
+      "created_at": "2026-12-01T06:09:18.849887"
     },
     {
       "stock_code": "277810",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(75) | 거래량2.9x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+6.2%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "signal_type": "sell",
+      "confidence": 0.7667,
+      "reason": "RSI과매수(77)",
       "price": 0,
-      "created_at": "2026-11-30T06:09:20.733549"
+      "created_at": "2026-12-01T06:08:17.818619"
     },
     {
-      "stock_code": "307950",
+      "stock_code": "036930",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.75,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
+      "confidence": 0.5,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:08:19.603082"
+      "created_at": "2026-12-01T06:08:17.818612"
+    },
+    {
+      "stock_code": "005940",
+      "stock_name": "",
+      "strategy": "RSI+MACD(swing)",
+      "signal_type": "buy",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
+      "price": 0,
+      "created_at": "2026-12-01T06:08:17.818604"
     },
     {
       "stock_code": "006800",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.9167,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+4.9%) | 디커플링모멘텀",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.6x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:08:19.603074"
+      "created_at": "2026-12-01T06:08:17.818593"
     },
     {
-      "stock_code": "039490",
+      "stock_code": "086790",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
       "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(70) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+8.4%vsKOSPI+4.9%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.5%) | 디커플링모멘텀",
       "price": 0,
-      "created_at": "2026-11-30T06:08:19.603063"
+      "created_at": "2026-12-01T06:08:17.818568"
     },
     {
       "stock_code": "277810",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(75) | 거래량2.9x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+6.2%vsKOSPI+4.9%) | 디커플링모멘텀",
+      "signal_type": "sell",
+      "confidence": 0.7667,
+      "reason": "RSI과매수(77)",
       "price": 0,
-      "created_at": "2026-11-30T06:08:19.603037"
+      "created_at": "2026-12-01T06:07:18.838533"
     },
     {
-      "stock_code": "307950",
+      "stock_code": "036930",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.75,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
+      "confidence": 0.5,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:07:20.214203"
+      "created_at": "2026-12-01T06:07:18.838531"
+    },
+    {
+      "stock_code": "005940",
+      "stock_name": "",
+      "strategy": "RSI+MACD(swing)",
+      "signal_type": "buy",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
+      "price": 0,
+      "created_at": "2026-12-01T06:07:18.838529"
     },
     {
       "stock_code": "006800",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.9167,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+4.9%) | 디커플링모멘텀",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.6x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:07:20.214201"
+      "created_at": "2026-12-01T06:07:18.838525"
     },
     {
-      "stock_code": "039490",
+      "stock_code": "086790",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
       "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(70) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+8.4%vsKOSPI+4.9%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.5%) | 디커플링모멘텀",
       "price": 0,
-      "created_at": "2026-11-30T06:07:20.214199"
+      "created_at": "2026-12-01T06:07:18.838517"
     },
     {
       "stock_code": "277810",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(75) | 거래량2.9x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+6.2%vsKOSPI+4.9%) | 디커플링모멘텀",
+      "signal_type": "sell",
+      "confidence": 0.7667,
+      "reason": "RSI과매수(77)",
       "price": 0,
-      "created_at": "2026-11-30T06:07:20.214192"
+      "created_at": "2026-12-01T06:06:18.322645"
     },
     {
-      "stock_code": "307950",
+      "stock_code": "036930",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.75,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
+      "confidence": 0.5,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:06:18.671014"
+      "created_at": "2026-12-01T06:06:18.322637"
+    },
+    {
+      "stock_code": "005940",
+      "stock_name": "",
+      "strategy": "RSI+MACD(swing)",
+      "signal_type": "buy",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
+      "price": 0,
+      "created_at": "2026-12-01T06:06:18.322627"
     },
     {
       "stock_code": "006800",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.9167,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+4.7%) | 디커플링모멘텀",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.6x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:06:18.671005"
+      "created_at": "2026-12-01T06:06:18.322616"
     },
     {
-      "stock_code": "039490",
+      "stock_code": "086790",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
       "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(70) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+8.4%vsKOSPI+4.7%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.5%) | 디커플링모멘텀",
       "price": 0,
-      "created_at": "2026-11-30T06:06:18.670973"
+      "created_at": "2026-12-01T06:06:18.322590"
     },
     {
       "stock_code": "277810",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(75) | 거래량2.9x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+6.2%vsKOSPI+4.7%) | 디커플링모멘텀",
+      "signal_type": "sell",
+      "confidence": 0.7667,
+      "reason": "RSI과매수(77)",
       "price": 0,
-      "created_at": "2026-11-30T06:06:18.670947"
+      "created_at": "2026-12-01T06:05:19.519640"
     },
     {
-      "stock_code": "307950",
+      "stock_code": "036930",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.75,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
+      "confidence": 0.5,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:05:24.190694"
+      "created_at": "2026-12-01T06:05:19.519633"
+    },
+    {
+      "stock_code": "005940",
+      "stock_name": "",
+      "strategy": "RSI+MACD(swing)",
+      "signal_type": "buy",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
+      "price": 0,
+      "created_at": "2026-12-01T06:05:19.519625"
     },
     {
       "stock_code": "006800",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.9167,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+4.7%) | 디커플링모멘텀",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.6x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:05:24.190684"
+      "created_at": "2026-12-01T06:05:19.519613"
     },
     {
-      "stock_code": "039490",
+      "stock_code": "086790",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
       "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(70) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+8.4%vsKOSPI+4.7%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.4%) | 디커플링모멘텀",
       "price": 0,
-      "created_at": "2026-11-30T06:05:24.190672"
+      "created_at": "2026-12-01T06:05:19.519588"
     },
     {
       "stock_code": "277810",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(75) | 거래량2.9x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+6.2%vsKOSPI+4.7%) | 디커플링모멘텀",
+      "signal_type": "sell",
+      "confidence": 0.7667,
+      "reason": "RSI과매수(77)",
       "price": 0,
-      "created_at": "2026-11-30T06:05:24.190646"
+      "created_at": "2026-12-01T06:04:18.197749"
     },
     {
-      "stock_code": "307950",
+      "stock_code": "036930",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.75,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
+      "confidence": 0.5,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:04:19.063654"
+      "created_at": "2026-12-01T06:04:18.197739"
+    },
+    {
+      "stock_code": "005940",
+      "stock_name": "",
+      "strategy": "RSI+MACD(swing)",
+      "signal_type": "buy",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
+      "price": 0,
+      "created_at": "2026-12-01T06:04:18.197730"
     },
     {
       "stock_code": "006800",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.9167,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.6x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:04:19.063646"
+      "created_at": "2026-12-01T06:04:18.197718"
     },
     {
-      "stock_code": "039490",
+      "stock_code": "086790",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
       "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(70) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+8.4%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.4%) | 디커플링모멘텀",
       "price": 0,
-      "created_at": "2026-11-30T06:04:19.063636"
+      "created_at": "2026-12-01T06:04:18.197692"
     },
     {
       "stock_code": "277810",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(75) | 거래량2.9x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+6.2%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "signal_type": "sell",
+      "confidence": 0.7667,
+      "reason": "RSI과매수(77)",
       "price": 0,
-      "created_at": "2026-11-30T06:04:19.063610"
+      "created_at": "2026-12-01T06:03:18.089126"
     },
     {
-      "stock_code": "307950",
+      "stock_code": "036930",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.75,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
+      "confidence": 0.5,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:03:25.200454"
+      "created_at": "2026-12-01T06:03:18.089118"
+    },
+    {
+      "stock_code": "005940",
+      "stock_name": "",
+      "strategy": "RSI+MACD(swing)",
+      "signal_type": "buy",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
+      "price": 0,
+      "created_at": "2026-12-01T06:03:18.089110"
     },
     {
       "stock_code": "006800",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.9167,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.6x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:03:25.200451"
+      "created_at": "2026-12-01T06:03:18.089100"
     },
     {
-      "stock_code": "039490",
+      "stock_code": "086790",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
       "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(70) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+8.4%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.6%) | 디커플링모멘텀",
       "price": 0,
-      "created_at": "2026-11-30T06:03:25.200448"
+      "created_at": "2026-12-01T06:03:18.089074"
     },
     {
       "stock_code": "277810",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(75) | 거래량2.9x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+6.2%vsKOSPI+4.8%) | 디커플링모멘텀",
+      "signal_type": "sell",
+      "confidence": 0.7667,
+      "reason": "RSI과매수(77)",
       "price": 0,
-      "created_at": "2026-11-30T06:03:25.200440"
+      "created_at": "2026-12-01T06:02:18.594528"
     },
     {
-      "stock_code": "307950",
+      "stock_code": "036930",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.75,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
+      "confidence": 0.5,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:02:21.608674"
+      "created_at": "2026-12-01T06:02:18.594521"
+    },
+    {
+      "stock_code": "005940",
+      "stock_name": "",
+      "strategy": "RSI+MACD(swing)",
+      "signal_type": "buy",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
+      "price": 0,
+      "created_at": "2026-12-01T06:02:18.594514"
     },
     {
       "stock_code": "006800",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.9167,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+4.9%) | 디커플링모멘텀",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.6x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:02:21.608672"
+      "created_at": "2026-12-01T06:02:18.594505"
     },
     {
-      "stock_code": "039490",
+      "stock_code": "086790",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
       "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(70) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+8.4%vsKOSPI+4.9%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.6%) | 디커플링모멘텀",
       "price": 0,
-      "created_at": "2026-11-30T06:02:21.608668"
+      "created_at": "2026-12-01T06:02:18.594480"
     },
     {
       "stock_code": "277810",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(75) | 거래량2.9x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+6.2%vsKOSPI+4.9%) | 디커플링모멘텀",
+      "signal_type": "sell",
+      "confidence": 0.7667,
+      "reason": "RSI과매수(77)",
       "price": 0,
-      "created_at": "2026-11-30T06:02:21.608660"
+      "created_at": "2026-12-01T06:01:19.920111"
     },
     {
-      "stock_code": "307950",
+      "stock_code": "036930",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.75,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
+      "confidence": 0.5,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:01:20.886723"
+      "created_at": "2026-12-01T06:01:19.920106"
     },
     {
-      "stock_code": "006800",
+      "stock_code": "005940",
       "stock_name": "",
       "strategy": "RSI+MACD(swing)",
       "signal_type": "buy",
-      "confidence": 0.9167,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+5.0%) | 디커플링모멘텀",
+      "confidence": 0.6667,
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
       "price": 0,
-      "created_at": "2026-11-30T06:01:20.886713"
-    },
-    {
-      "stock_code": "039490",
-      "stock_name": "",
-      "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(70) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+8.4%vsKOSPI+5.0%) | 디커플링모멘텀",
-      "price": 0,
-      "created_at": "2026-11-30T06:01:20.886701"
-    },
-    {
-      "stock_code": "277810",
-      "stock_name": "",
-      "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(75) | 거래량2.9x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+6.2%vsKOSPI+5.0%) | 디커플링모멘텀",
-      "price": 0,
-      "created_at": "2026-11-30T06:01:20.886675"
-    },
-    {
-      "stock_code": "307950",
-      "stock_name": "",
-      "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 0.75,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
-      "price": 0,
-      "created_at": "2026-11-30T06:00:29.542937"
-    },
-    {
-      "stock_code": "006800",
-      "stock_name": "",
-      "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 0.9167,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+5.0%) | 디커플링모멘텀",
-      "price": 0,
-      "created_at": "2026-11-30T06:00:29.542929"
-    },
-    {
-      "stock_code": "039490",
-      "stock_name": "",
-      "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(70) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+8.4%vsKOSPI+5.0%) | 디커플링모멘텀",
-      "price": 0,
-      "created_at": "2026-11-30T06:00:29.542918"
-    },
-    {
-      "stock_code": "277810",
-      "stock_name": "",
-      "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(75) | 거래량2.9x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+6.2%vsKOSPI+5.0%) | 디커플링모멘텀",
-      "price": 0,
-      "created_at": "2026-11-30T06:00:29.542892"
-    },
-    {
-      "stock_code": "307950",
-      "stock_name": "",
-      "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 0.75,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
-      "price": 0,
-      "created_at": "2026-11-30T05:59:23.540539"
-    },
-    {
-      "stock_code": "006800",
-      "stock_name": "",
-      "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 0.9167,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+4.9%) | 디커플링모멘텀",
-      "price": 0,
-      "created_at": "2026-11-30T05:59:23.540531"
-    },
-    {
-      "stock_code": "039490",
-      "stock_name": "",
-      "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(70) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+8.4%vsKOSPI+4.9%) | 디커플링모멘텀",
-      "price": 0,
-      "created_at": "2026-11-30T05:59:23.540521"
-    },
-    {
-      "stock_code": "277810",
-      "stock_name": "",
-      "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 1.0,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(75) | 거래량2.9x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+6.2%vsKOSPI+4.9%) | 디커플링모멘텀",
-      "price": 0,
-      "created_at": "2026-11-30T05:59:23.540495"
-    },
-    {
-      "stock_code": "307950",
-      "stock_name": "",
-      "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 0.75,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
-      "price": 0,
-      "created_at": "2026-11-30T05:58:27.726560"
-    },
-    {
-      "stock_code": "006800",
-      "stock_name": "",
-      "strategy": "RSI+MACD(swing)",
-      "signal_type": "buy",
-      "confidence": 0.9167,
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.8x | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+7.9%vsKOSPI+4.9%) | 디커플링모멘텀",
-      "price": 0,
-      "created_at": "2026-11-30T05:58:27.726549"
+      "created_at": "2026-12-01T06:01:19.920100"
     }
   ]
 }

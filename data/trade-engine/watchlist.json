@@ -1,54 +1,70 @@
 {
-  "exported_at": "2026-11-30T07:00:01.215355+00:00",
-  "total_stocks": 14,
+  "exported_at": "2026-12-01T07:00:01.277117+00:00",
+  "total_stocks": 21,
   "watchlist_all": [
     {
       "stock_code": "277810",
       "stock_name": "레인보우로보틱스",
       "market": "KOSPI",
       "sector": "기계",
-      "signal_count": 1774,
-      "buy_count": 1774,
-      "sell_count": 0,
-      "avg_confidence": 0.9796598647125115,
+      "signal_count": 1828,
+      "buy_count": 1464,
+      "sell_count": 364,
+      "avg_confidence": 0.9334770240700185,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+11.5%vsKOSPI+6.7%) | 디커플링모멘텀",
+      "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(65) | 거래량3.2x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+14.6%vsKOSPI-3.9%) | 디커플링모멘텀",
       "latest_price": 0,
-      "latest_at": "2026-11-24T01:01:21.037057"
+      "latest_at": "2026-11-25T00:05:26.345545"
     },
     {
       "stock_code": "307950",
       "stock_name": "현대오토에버",
       "market": "KOSPI",
       "sector": "",
-      "signal_count": 1569,
-      "buy_count": 1569,
+      "signal_count": 1590,
+      "buy_count": 1590,
       "sell_count": 0,
-      "avg_confidence": 0.8339458891013232,
+      "avg_confidence": 0.8565301886792237,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "latest_reason": "MACD히스토그램↑ | RSI모멘텀(58) | MA정배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(21) | 주봉MA20아래 | 상대강도(+22.2%vsKOSPI+6.7%) | 디커플링모멘텀",
+      "latest_reason": "MACD히스토그램↑ | RSI모멘텀(61) | 거래량3.1x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+28.5%vsKOSPI-3.9%) | 디커플링모멘텀",
       "latest_price": 0,
-      "latest_at": "2026-11-24T01:01:21.037068"
+      "latest_at": "2026-11-25T00:05:26.345572"
     },
     {
       "stock_code": "006800",
       "stock_name": "미래에셋증권",
       "market": "KOSPI",
       "sector": "증권",
-      "signal_count": 366,
-      "buy_count": 366,
+      "signal_count": 730,
+      "buy_count": 730,
       "sell_count": 0,
-      "avg_confidence": 0.8916494535519096,
+      "avg_confidence": 0.8159765753424609,
       "strategies": [
         "RSI+MACD(swing)"
       ],
       "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 거래량2.4x | MA역배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+14.0%vsKOSPI+2.7%) | 디커플링모멘텀",
       "latest_price": 0,
       "latest_at": "2026-11-30T00:05:23.450282"
+    },
+    {
+      "stock_code": "036930",
+      "stock_name": "주성엔지니어링",
+      "market": "KOSPI",
+      "sector": "반도체와반도체장비",
+      "signal_count": 528,
+      "buy_count": 528,
+      "sell_count": 0,
+      "avg_confidence": 0.56882689393939,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "latest_reason": "2일연속상승 | MACD골든크로스 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+13.3%vsKOSPI+2.7%) | 디커플링모멘텀",
+      "latest_price": 0,
+      "latest_at": "2026-11-30T00:05:23.450290"
     },
     {
       "stock_code": "039490",
@@ -67,30 +83,46 @@
       "latest_at": "2026-11-30T00:05:23.450274"
     },
     {
-      "stock_code": "036930",
-      "stock_name": "주성엔지니어링",
+      "stock_code": "005940",
+      "stock_name": "NH투자증권",
       "market": "KOSPI",
-      "sector": "반도체와반도체장비",
-      "signal_count": 164,
-      "buy_count": 164,
+      "sector": "증권",
+      "signal_count": 364,
+      "buy_count": 364,
       "sell_count": 0,
-      "avg_confidence": 0.6667000000000022,
+      "avg_confidence": 0.7568799450549434,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "latest_reason": "2일연속상승 | MACD골든크로스 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+13.3%vsKOSPI+2.7%) | 디커플링모멘텀",
+      "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.3x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.3%vsKOSPI+1.6%) | 디커플링모멘텀",
       "latest_price": 0,
-      "latest_at": "2026-11-30T00:05:23.450290"
+      "latest_at": "2026-12-01T00:05:34.006751"
+    },
+    {
+      "stock_code": "086790",
+      "stock_name": "하나금융지주",
+      "market": "KOSPI",
+      "sector": "은행",
+      "signal_count": 310,
+      "buy_count": 310,
+      "sell_count": 0,
+      "avg_confidence": 0.8613041935483855,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "latest_reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.4%) | 디커플링모멘텀",
+      "latest_price": 0,
+      "latest_at": "2026-12-01T01:01:19.998977"
     },
     {
       "stock_code": "326030",
       "stock_name": "SK바이오팜",
       "market": "KOSPI",
       "sector": "제약",
-      "signal_count": 56,
-      "buy_count": 56,
+      "signal_count": 238,
+      "buy_count": 238,
       "sell_count": 0,
-      "avg_confidence": 1.0,
+      "avg_confidence": 0.6176470588235297,
       "strategies": [
         "RSI+MACD(swing)"
       ],
@@ -99,12 +131,60 @@
       "latest_at": "2026-11-30T00:05:23.450256"
     },
     {
+      "stock_code": "016360",
+      "stock_name": "삼성증권",
+      "market": "KOSPI",
+      "sector": "증권",
+      "signal_count": 236,
+      "buy_count": 236,
+      "sell_count": 0,
+      "avg_confidence": 0.8082550847457646,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.2x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+7.6%vsKOSPI+1.6%) | 디커플링모멘텀",
+      "latest_price": 0,
+      "latest_at": "2026-12-01T00:05:34.006761"
+    },
+    {
+      "stock_code": "323410",
+      "stock_name": "카카오뱅크",
+      "market": "KOSPI",
+      "sector": "은행",
+      "signal_count": 182,
+      "buy_count": 182,
+      "sell_count": 0,
+      "avg_confidence": 0.5,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "latest_reason": "MA정배열 | 주봉골든크로스 | 주봉MA20위",
+      "latest_price": 0,
+      "latest_at": "2026-12-01T02:05:19.719265"
+    },
+    {
+      "stock_code": "000500",
+      "stock_name": "가온전선",
+      "market": "KOSPI",
+      "sector": "",
+      "signal_count": 182,
+      "buy_count": 182,
+      "sell_count": 0,
+      "avg_confidence": 0.75,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(57) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
+      "latest_price": 0,
+      "latest_at": "2026-12-01T02:05:19.719257"
+    },
+    {
       "stock_code": "005930",
       "stock_name": "삼성전자",
       "market": "KOSPI",
       "sector": "반도체",
-      "signal_count": 38,
-      "buy_count": 38,
+      "signal_count": 91,
+      "buy_count": 91,
       "sell_count": 0,
       "avg_confidence": 0.5,
       "strategies": [
@@ -113,6 +193,38 @@
       "latest_reason": "2일연속상승 | RSI반등(38) | RSI sweet(38) | EMA20하방 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+4.4%vsKOSPI+2.7%) | 디커플링모멘텀",
       "latest_price": 0,
       "latest_at": "2026-11-30T00:05:23.450297"
+    },
+    {
+      "stock_code": "000660",
+      "stock_name": "SK하이닉스",
+      "market": "KOSPI",
+      "sector": "반도체",
+      "signal_count": 68,
+      "buy_count": 68,
+      "sell_count": 0,
+      "avg_confidence": 0.5,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(50) | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+11.3%vsKOSPI+1.6%) | 디커플링모멘텀",
+      "latest_price": 0,
+      "latest_at": "2026-12-01T00:05:34.006767"
+    },
+    {
+      "stock_code": "042700",
+      "stock_name": "한미반도체",
+      "market": "KOSPI",
+      "sector": "반도체와반도체장비",
+      "signal_count": 54,
+      "buy_count": 54,
+      "sell_count": 0,
+      "avg_confidence": 0.5,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "latest_reason": "2일연속상승 | MACD히스토그램↑ | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+4.4%vsKOSPI+1.6%) | 디커플링모멘텀",
+      "latest_price": 0,
+      "latest_at": "2026-12-01T00:05:34.006769"
     },
     {
       "stock_code": "196170",
@@ -129,22 +241,6 @@
       "latest_reason": "MACD골든크로스 | RSI반등(36) | RSI sweet(36) | EMA20하방 | MA역배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(6) | 주봉MA20아래 | 상대강도(+7.2%vsKOSPI+2.2%)",
       "latest_price": 0,
       "latest_at": "2026-11-26T00:26:17.771258"
-    },
-    {
-      "stock_code": "042700",
-      "stock_name": "한미반도체",
-      "market": "KOSPI",
-      "sector": "반도체와반도체장비",
-      "signal_count": 28,
-      "buy_count": 28,
-      "sell_count": 0,
-      "avg_confidence": 0.5,
-      "strategies": [
-        "RSI+MACD(swing)"
-      ],
-      "latest_reason": "2일연속상승 | MACD골든크로스 | EMA20하방 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+7.5%vsKOSPI+6.4%) | 디커플링모멘텀",
-      "latest_price": 0,
-      "latest_at": "2026-11-24T01:57:18.863451"
     },
     {
       "stock_code": "377300",
@@ -211,6 +307,22 @@
       "latest_at": "2026-11-27T01:01:19.776818"
     },
     {
+      "stock_code": "030520",
+      "stock_name": "한컴",
+      "market": "",
+      "sector": "",
+      "signal_count": 1,
+      "buy_count": 1,
+      "sell_count": 0,
+      "avg_confidence": 0.2971,
+      "strategies": [
+        "dart_momentum"
+      ],
+      "latest_reason": "공시: 주요사항보고서(자기주식취득신탁계약체결결정) | 감성점수: 0.87 | 거래량급증: True",
+      "latest_price": 0,
+      "latest_at": "2026-12-01T01:54:18.656922"
+    },
+    {
       "stock_code": "089030",
       "stock_name": "테크윙",
       "market": "KOSDAQ",
@@ -230,12 +342,28 @@
   "by_niche": {
     "시장분석": [
       {
+        "stock_code": "086790",
+        "stock_name": "하나금융지주",
+        "market": "KOSPI",
+        "sector": "은행",
+        "signal_count": 310,
+        "buy_count": 310,
+        "sell_count": 0,
+        "avg_confidence": 0.8613041935483855,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.4%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-12-01T01:01:19.998977"
+      },
+      {
         "stock_code": "005930",
         "stock_name": "삼성전자",
         "market": "KOSPI",
         "sector": "반도체",
-        "signal_count": 38,
-        "buy_count": 38,
+        "signal_count": 91,
+        "buy_count": 91,
         "sell_count": 0,
         "avg_confidence": 0.5,
         "strategies": [
@@ -244,6 +372,22 @@
         "latest_reason": "2일연속상승 | RSI반등(38) | RSI sweet(38) | EMA20하방 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+4.4%vsKOSPI+2.7%) | 디커플링모멘텀",
         "latest_price": 0,
         "latest_at": "2026-11-30T00:05:23.450297"
+      },
+      {
+        "stock_code": "000660",
+        "stock_name": "SK하이닉스",
+        "market": "KOSPI",
+        "sector": "반도체",
+        "signal_count": 68,
+        "buy_count": 68,
+        "sell_count": 0,
+        "avg_confidence": 0.5,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(50) | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+11.3%vsKOSPI+1.6%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-12-01T00:05:34.006767"
       },
       {
         "stock_code": "373220",
@@ -268,48 +412,64 @@
         "stock_name": "레인보우로보틱스",
         "market": "KOSPI",
         "sector": "기계",
-        "signal_count": 1774,
-        "buy_count": 1774,
-        "sell_count": 0,
-        "avg_confidence": 0.9796598647125115,
+        "signal_count": 1828,
+        "buy_count": 1464,
+        "sell_count": 364,
+        "avg_confidence": 0.9334770240700185,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+11.5%vsKOSPI+6.7%) | 디커플링모멘텀",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(65) | 거래량3.2x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+14.6%vsKOSPI-3.9%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-11-24T01:01:21.037057"
+        "latest_at": "2026-11-25T00:05:26.345545"
       },
       {
         "stock_code": "307950",
         "stock_name": "현대오토에버",
         "market": "KOSPI",
         "sector": "",
-        "signal_count": 1569,
-        "buy_count": 1569,
+        "signal_count": 1590,
+        "buy_count": 1590,
         "sell_count": 0,
-        "avg_confidence": 0.8339458891013232,
+        "avg_confidence": 0.8565301886792237,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "MACD히스토그램↑ | RSI모멘텀(58) | MA정배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(21) | 주봉MA20아래 | 상대강도(+22.2%vsKOSPI+6.7%) | 디커플링모멘텀",
+        "latest_reason": "MACD히스토그램↑ | RSI모멘텀(61) | 거래량3.1x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+28.5%vsKOSPI-3.9%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-11-24T01:01:21.037068"
+        "latest_at": "2026-11-25T00:05:26.345572"
       },
       {
         "stock_code": "006800",
         "stock_name": "미래에셋증권",
         "market": "KOSPI",
         "sector": "증권",
-        "signal_count": 366,
-        "buy_count": 366,
+        "signal_count": 730,
+        "buy_count": 730,
         "sell_count": 0,
-        "avg_confidence": 0.8916494535519096,
+        "avg_confidence": 0.8159765753424609,
         "strategies": [
           "RSI+MACD(swing)"
         ],
         "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 거래량2.4x | MA역배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+14.0%vsKOSPI+2.7%) | 디커플링모멘텀",
         "latest_price": 0,
         "latest_at": "2026-11-30T00:05:23.450282"
+      },
+      {
+        "stock_code": "036930",
+        "stock_name": "주성엔지니어링",
+        "market": "KOSPI",
+        "sector": "반도체와반도체장비",
+        "signal_count": 528,
+        "buy_count": 528,
+        "sell_count": 0,
+        "avg_confidence": 0.56882689393939,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD골든크로스 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+13.3%vsKOSPI+2.7%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-11-30T00:05:23.450290"
       },
       {
         "stock_code": "039490",
@@ -328,30 +488,30 @@
         "latest_at": "2026-11-30T00:05:23.450274"
       },
       {
-        "stock_code": "036930",
-        "stock_name": "주성엔지니어링",
+        "stock_code": "005940",
+        "stock_name": "NH투자증권",
         "market": "KOSPI",
-        "sector": "반도체와반도체장비",
-        "signal_count": 164,
-        "buy_count": 164,
+        "sector": "증권",
+        "signal_count": 364,
+        "buy_count": 364,
         "sell_count": 0,
-        "avg_confidence": 0.6667000000000022,
+        "avg_confidence": 0.7568799450549434,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | MACD골든크로스 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+13.3%vsKOSPI+2.7%) | 디커플링모멘텀",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.3x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.3%vsKOSPI+1.6%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-11-30T00:05:23.450290"
+        "latest_at": "2026-12-01T00:05:34.006751"
       },
       {
         "stock_code": "326030",
         "stock_name": "SK바이오팜",
         "market": "KOSPI",
         "sector": "제약",
-        "signal_count": 56,
-        "buy_count": 56,
+        "signal_count": 238,
+        "buy_count": 238,
         "sell_count": 0,
-        "avg_confidence": 1.0,
+        "avg_confidence": 0.6176470588235297,
         "strategies": [
           "RSI+MACD(swing)"
         ],
@@ -360,68 +520,52 @@
         "latest_at": "2026-11-30T00:05:23.450256"
       },
       {
-        "stock_code": "196170",
-        "stock_name": "알테오젠",
+        "stock_code": "016360",
+        "stock_name": "삼성증권",
         "market": "KOSPI",
-        "sector": "생물공학",
-        "signal_count": 31,
-        "buy_count": 31,
+        "sector": "증권",
+        "signal_count": 236,
+        "buy_count": 236,
         "sell_count": 0,
-        "avg_confidence": 0.6048387096774194,
+        "avg_confidence": 0.8082550847457646,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "MACD골든크로스 | RSI반등(36) | RSI sweet(36) | EMA20하방 | MA역배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(6) | 주봉MA20아래 | 상대강도(+7.2%vsKOSPI+2.2%)",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.2x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+7.6%vsKOSPI+1.6%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-11-26T00:26:17.771258"
+        "latest_at": "2026-12-01T00:05:34.006761"
       },
       {
-        "stock_code": "042700",
-        "stock_name": "한미반도체",
+        "stock_code": "323410",
+        "stock_name": "카카오뱅크",
         "market": "KOSPI",
-        "sector": "반도체와반도체장비",
-        "signal_count": 28,
-        "buy_count": 28,
+        "sector": "은행",
+        "signal_count": 182,
+        "buy_count": 182,
         "sell_count": 0,
         "avg_confidence": 0.5,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | MACD골든크로스 | EMA20하방 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+7.5%vsKOSPI+6.4%) | 디커플링모멘텀",
+        "latest_reason": "MA정배열 | 주봉골든크로스 | 주봉MA20위",
         "latest_price": 0,
-        "latest_at": "2026-11-24T01:57:18.863451"
+        "latest_at": "2026-12-01T02:05:19.719265"
       },
       {
-        "stock_code": "377300",
-        "stock_name": "카카오페이",
+        "stock_code": "000500",
+        "stock_name": "가온전선",
         "market": "KOSPI",
-        "sector": "IT서비스",
-        "signal_count": 18,
-        "buy_count": 18,
+        "sector": "",
+        "signal_count": 182,
+        "buy_count": 182,
         "sell_count": 0,
-        "avg_confidence": 0.5833,
+        "avg_confidence": 0.75,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(57) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위",
         "latest_price": 0,
-        "latest_at": "2026-11-26T00:26:17.771249"
-      },
-      {
-        "stock_code": "278470",
-        "stock_name": "에이피알",
-        "market": "KOSPI",
-        "sector": "화장품",
-        "signal_count": 18,
-        "buy_count": 18,
-        "sell_count": 0,
-        "avg_confidence": 0.9167000000000001,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(58) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+11.9%vsKOSPI+2.2%) | 디커플링모멘텀",
-        "latest_price": 0,
-        "latest_at": "2026-11-26T00:26:17.771230"
+        "latest_at": "2026-12-01T02:05:19.719257"
       }
     ],
     "테마분석": [
@@ -430,48 +574,64 @@
         "stock_name": "레인보우로보틱스",
         "market": "KOSPI",
         "sector": "기계",
-        "signal_count": 1774,
-        "buy_count": 1774,
-        "sell_count": 0,
-        "avg_confidence": 0.9796598647125115,
+        "signal_count": 1828,
+        "buy_count": 1464,
+        "sell_count": 364,
+        "avg_confidence": 0.9334770240700185,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+11.5%vsKOSPI+6.7%) | 디커플링모멘텀",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(65) | 거래량3.2x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+14.6%vsKOSPI-3.9%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-11-24T01:01:21.037057"
+        "latest_at": "2026-11-25T00:05:26.345545"
       },
       {
         "stock_code": "307950",
         "stock_name": "현대오토에버",
         "market": "KOSPI",
         "sector": "",
-        "signal_count": 1569,
-        "buy_count": 1569,
+        "signal_count": 1590,
+        "buy_count": 1590,
         "sell_count": 0,
-        "avg_confidence": 0.8339458891013232,
+        "avg_confidence": 0.8565301886792237,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "MACD히스토그램↑ | RSI모멘텀(58) | MA정배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(21) | 주봉MA20아래 | 상대강도(+22.2%vsKOSPI+6.7%) | 디커플링모멘텀",
+        "latest_reason": "MACD히스토그램↑ | RSI모멘텀(61) | 거래량3.1x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+28.5%vsKOSPI-3.9%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-11-24T01:01:21.037068"
+        "latest_at": "2026-11-25T00:05:26.345572"
       },
       {
         "stock_code": "006800",
         "stock_name": "미래에셋증권",
         "market": "KOSPI",
         "sector": "증권",
-        "signal_count": 366,
-        "buy_count": 366,
+        "signal_count": 730,
+        "buy_count": 730,
         "sell_count": 0,
-        "avg_confidence": 0.8916494535519096,
+        "avg_confidence": 0.8159765753424609,
         "strategies": [
           "RSI+MACD(swing)"
         ],
         "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 거래량2.4x | MA역배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+14.0%vsKOSPI+2.7%) | 디커플링모멘텀",
         "latest_price": 0,
         "latest_at": "2026-11-30T00:05:23.450282"
+      },
+      {
+        "stock_code": "036930",
+        "stock_name": "주성엔지니어링",
+        "market": "KOSPI",
+        "sector": "반도체와반도체장비",
+        "signal_count": 528,
+        "buy_count": 528,
+        "sell_count": 0,
+        "avg_confidence": 0.56882689393939,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD골든크로스 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+13.3%vsKOSPI+2.7%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-11-30T00:05:23.450290"
       },
       {
         "stock_code": "039490",
@@ -490,30 +650,46 @@
         "latest_at": "2026-11-30T00:05:23.450274"
       },
       {
-        "stock_code": "036930",
-        "stock_name": "주성엔지니어링",
+        "stock_code": "005940",
+        "stock_name": "NH투자증권",
         "market": "KOSPI",
-        "sector": "반도체와반도체장비",
-        "signal_count": 164,
-        "buy_count": 164,
+        "sector": "증권",
+        "signal_count": 364,
+        "buy_count": 364,
         "sell_count": 0,
-        "avg_confidence": 0.6667000000000022,
+        "avg_confidence": 0.7568799450549434,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | MACD골든크로스 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+13.3%vsKOSPI+2.7%) | 디커플링모멘텀",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.3x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.3%vsKOSPI+1.6%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-11-30T00:05:23.450290"
+        "latest_at": "2026-12-01T00:05:34.006751"
+      },
+      {
+        "stock_code": "086790",
+        "stock_name": "하나금융지주",
+        "market": "KOSPI",
+        "sector": "은행",
+        "signal_count": 310,
+        "buy_count": 310,
+        "sell_count": 0,
+        "avg_confidence": 0.8613041935483855,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.4%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-12-01T01:01:19.998977"
       },
       {
         "stock_code": "326030",
         "stock_name": "SK바이오팜",
         "market": "KOSPI",
         "sector": "제약",
-        "signal_count": 56,
-        "buy_count": 56,
+        "signal_count": 238,
+        "buy_count": 238,
         "sell_count": 0,
-        "avg_confidence": 1.0,
+        "avg_confidence": 0.6176470588235297,
         "strategies": [
           "RSI+MACD(swing)"
         ],
@@ -522,68 +698,36 @@
         "latest_at": "2026-11-30T00:05:23.450256"
       },
       {
-        "stock_code": "005930",
-        "stock_name": "삼성전자",
+        "stock_code": "016360",
+        "stock_name": "삼성증권",
         "market": "KOSPI",
-        "sector": "반도체",
-        "signal_count": 38,
-        "buy_count": 38,
+        "sector": "증권",
+        "signal_count": 236,
+        "buy_count": 236,
+        "sell_count": 0,
+        "avg_confidence": 0.8082550847457646,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.2x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+7.6%vsKOSPI+1.6%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-12-01T00:05:34.006761"
+      },
+      {
+        "stock_code": "323410",
+        "stock_name": "카카오뱅크",
+        "market": "KOSPI",
+        "sector": "은행",
+        "signal_count": 182,
+        "buy_count": 182,
         "sell_count": 0,
         "avg_confidence": 0.5,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | RSI반등(38) | RSI sweet(38) | EMA20하방 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+4.4%vsKOSPI+2.7%) | 디커플링모멘텀",
+        "latest_reason": "MA정배열 | 주봉골든크로스 | 주봉MA20위",
         "latest_price": 0,
-        "latest_at": "2026-11-30T00:05:23.450297"
-      },
-      {
-        "stock_code": "196170",
-        "stock_name": "알테오젠",
-        "market": "KOSPI",
-        "sector": "생물공학",
-        "signal_count": 31,
-        "buy_count": 31,
-        "sell_count": 0,
-        "avg_confidence": 0.6048387096774194,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "MACD골든크로스 | RSI반등(36) | RSI sweet(36) | EMA20하방 | MA역배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(6) | 주봉MA20아래 | 상대강도(+7.2%vsKOSPI+2.2%)",
-        "latest_price": 0,
-        "latest_at": "2026-11-26T00:26:17.771258"
-      },
-      {
-        "stock_code": "042700",
-        "stock_name": "한미반도체",
-        "market": "KOSPI",
-        "sector": "반도체와반도체장비",
-        "signal_count": 28,
-        "buy_count": 28,
-        "sell_count": 0,
-        "avg_confidence": 0.5,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "2일연속상승 | MACD골든크로스 | EMA20하방 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+7.5%vsKOSPI+6.4%) | 디커플링모멘텀",
-        "latest_price": 0,
-        "latest_at": "2026-11-24T01:57:18.863451"
-      },
-      {
-        "stock_code": "377300",
-        "stock_name": "카카오페이",
-        "market": "KOSPI",
-        "sector": "IT서비스",
-        "signal_count": 18,
-        "buy_count": 18,
-        "sell_count": 0,
-        "avg_confidence": 0.5833,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
-        "latest_price": 0,
-        "latest_at": "2026-11-26T00:26:17.771249"
+        "latest_at": "2026-12-01T02:05:19.719265"
       }
     ],
     "수급분석": [
@@ -592,48 +736,64 @@
         "stock_name": "레인보우로보틱스",
         "market": "KOSPI",
         "sector": "기계",
-        "signal_count": 1774,
-        "buy_count": 1774,
-        "sell_count": 0,
-        "avg_confidence": 0.9796598647125115,
+        "signal_count": 1828,
+        "buy_count": 1464,
+        "sell_count": 364,
+        "avg_confidence": 0.9334770240700185,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+11.5%vsKOSPI+6.7%) | 디커플링모멘텀",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(65) | 거래량3.2x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+14.6%vsKOSPI-3.9%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-11-24T01:01:21.037057"
+        "latest_at": "2026-11-25T00:05:26.345545"
       },
       {
         "stock_code": "307950",
         "stock_name": "현대오토에버",
         "market": "KOSPI",
         "sector": "",
-        "signal_count": 1569,
-        "buy_count": 1569,
+        "signal_count": 1590,
+        "buy_count": 1590,
         "sell_count": 0,
-        "avg_confidence": 0.8339458891013232,
+        "avg_confidence": 0.8565301886792237,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "MACD히스토그램↑ | RSI모멘텀(58) | MA정배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(21) | 주봉MA20아래 | 상대강도(+22.2%vsKOSPI+6.7%) | 디커플링모멘텀",
+        "latest_reason": "MACD히스토그램↑ | RSI모멘텀(61) | 거래량3.1x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+28.5%vsKOSPI-3.9%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-11-24T01:01:21.037068"
+        "latest_at": "2026-11-25T00:05:26.345572"
       },
       {
         "stock_code": "006800",
         "stock_name": "미래에셋증권",
         "market": "KOSPI",
         "sector": "증권",
-        "signal_count": 366,
-        "buy_count": 366,
+        "signal_count": 730,
+        "buy_count": 730,
         "sell_count": 0,
-        "avg_confidence": 0.8916494535519096,
+        "avg_confidence": 0.8159765753424609,
         "strategies": [
           "RSI+MACD(swing)"
         ],
         "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | 거래량2.4x | MA역배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+14.0%vsKOSPI+2.7%) | 디커플링모멘텀",
         "latest_price": 0,
         "latest_at": "2026-11-30T00:05:23.450282"
+      },
+      {
+        "stock_code": "036930",
+        "stock_name": "주성엔지니어링",
+        "market": "KOSPI",
+        "sector": "반도체와반도체장비",
+        "signal_count": 528,
+        "buy_count": 528,
+        "sell_count": 0,
+        "avg_confidence": 0.56882689393939,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD골든크로스 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+13.3%vsKOSPI+2.7%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-11-30T00:05:23.450290"
       },
       {
         "stock_code": "039490",
@@ -652,30 +812,46 @@
         "latest_at": "2026-11-30T00:05:23.450274"
       },
       {
-        "stock_code": "036930",
-        "stock_name": "주성엔지니어링",
+        "stock_code": "005940",
+        "stock_name": "NH투자증권",
         "market": "KOSPI",
-        "sector": "반도체와반도체장비",
-        "signal_count": 164,
-        "buy_count": 164,
+        "sector": "증권",
+        "signal_count": 364,
+        "buy_count": 364,
         "sell_count": 0,
-        "avg_confidence": 0.6667000000000022,
+        "avg_confidence": 0.7568799450549434,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | MACD골든크로스 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+13.3%vsKOSPI+2.7%) | 디커플링모멘텀",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.3x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.3%vsKOSPI+1.6%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-11-30T00:05:23.450290"
+        "latest_at": "2026-12-01T00:05:34.006751"
+      },
+      {
+        "stock_code": "086790",
+        "stock_name": "하나금융지주",
+        "market": "KOSPI",
+        "sector": "은행",
+        "signal_count": 310,
+        "buy_count": 310,
+        "sell_count": 0,
+        "avg_confidence": 0.8613041935483855,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(50) | 거래량2.1x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.2%vsKOSPI+1.4%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-12-01T01:01:19.998977"
       },
       {
         "stock_code": "326030",
         "stock_name": "SK바이오팜",
         "market": "KOSPI",
         "sector": "제약",
-        "signal_count": 56,
-        "buy_count": 56,
+        "signal_count": 238,
+        "buy_count": 238,
         "sell_count": 0,
-        "avg_confidence": 1.0,
+        "avg_confidence": 0.6176470588235297,
         "strategies": [
           "RSI+MACD(swing)"
         ],
@@ -684,68 +860,36 @@
         "latest_at": "2026-11-30T00:05:23.450256"
       },
       {
-        "stock_code": "005930",
-        "stock_name": "삼성전자",
+        "stock_code": "016360",
+        "stock_name": "삼성증권",
         "market": "KOSPI",
-        "sector": "반도체",
-        "signal_count": 38,
-        "buy_count": 38,
+        "sector": "증권",
+        "signal_count": 236,
+        "buy_count": 236,
+        "sell_count": 0,
+        "avg_confidence": 0.8082550847457646,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.2x | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+7.6%vsKOSPI+1.6%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-12-01T00:05:34.006761"
+      },
+      {
+        "stock_code": "323410",
+        "stock_name": "카카오뱅크",
+        "market": "KOSPI",
+        "sector": "은행",
+        "signal_count": 182,
+        "buy_count": 182,
         "sell_count": 0,
         "avg_confidence": 0.5,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | RSI반등(38) | RSI sweet(38) | EMA20하방 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+4.4%vsKOSPI+2.7%) | 디커플링모멘텀",
+        "latest_reason": "MA정배열 | 주봉골든크로스 | 주봉MA20위",
         "latest_price": 0,
-        "latest_at": "2026-11-30T00:05:23.450297"
-      },
-      {
-        "stock_code": "196170",
-        "stock_name": "알테오젠",
-        "market": "KOSPI",
-        "sector": "생물공학",
-        "signal_count": 31,
-        "buy_count": 31,
-        "sell_count": 0,
-        "avg_confidence": 0.6048387096774194,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "MACD골든크로스 | RSI반등(36) | RSI sweet(36) | EMA20하방 | MA역배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(6) | 주봉MA20아래 | 상대강도(+7.2%vsKOSPI+2.2%)",
-        "latest_price": 0,
-        "latest_at": "2026-11-26T00:26:17.771258"
-      },
-      {
-        "stock_code": "042700",
-        "stock_name": "한미반도체",
-        "market": "KOSPI",
-        "sector": "반도체와반도체장비",
-        "signal_count": 28,
-        "buy_count": 28,
-        "sell_count": 0,
-        "avg_confidence": 0.5,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "2일연속상승 | MACD골든크로스 | EMA20하방 | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+7.5%vsKOSPI+6.4%) | 디커플링모멘텀",
-        "latest_price": 0,
-        "latest_at": "2026-11-24T01:57:18.863451"
-      },
-      {
-        "stock_code": "377300",
-        "stock_name": "카카오페이",
-        "market": "KOSPI",
-        "sector": "IT서비스",
-        "signal_count": 18,
-        "buy_count": 18,
-        "sell_count": 0,
-        "avg_confidence": 0.5833,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(52) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
-        "latest_price": 0,
-        "latest_at": "2026-11-26T00:26:17.771249"
+        "latest_at": "2026-12-01T02:05:19.719265"
       }
     ]
   }

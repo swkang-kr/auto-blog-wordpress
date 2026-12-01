@@ -1,6 +1,42 @@
 {
-  "exported_at": "2026-11-30T07:00:00.747813+00:00",
+  "exported_at": "2026-12-01T07:00:00.712014+00:00",
   "trades": [
+    {
+      "stock_code": "TSLA",
+      "stock_name": "TSLA",
+      "side": "sell",
+      "quantity": 1,
+      "price": 404.65,
+      "pnl": 13.75,
+      "pnl_rate": 3.5176,
+      "strategy": "US_SWING",
+      "reason": "us_swing_trailing",
+      "filled_at": "2026-11-30T14:54:15"
+    },
+    {
+      "stock_code": "TSM",
+      "stock_name": "TSM",
+      "side": "buy",
+      "quantity": 1,
+      "price": 367.32,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(46.2) | MACD골든크로스 [us_pre_qty=0]",
+      "filled_at": "2026-11-30T14:35:22"
+    },
+    {
+      "stock_code": "NVDA",
+      "stock_name": "NVDA",
+      "side": "buy",
+      "quantity": 3,
+      "price": 148.33,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(37.2) | MACD골든크로스 [us_pre_qty=0]",
+      "filled_at": "2026-11-30T14:35:18"
+    },
     {
       "stock_code": "TSLA",
       "stock_name": "TSLA",
@@ -60,30 +96,6 @@
       "strategy": "US_SWING",
       "reason": "RSI적정(32.9) | RSI과매도 | BB하단근접 [us_pre_qty=0]",
       "filled_at": "2026-11-25T16:44:18"
-    },
-    {
-      "stock_code": "GOOGL",
-      "stock_name": "GOOGL",
-      "side": "buy",
-      "quantity": 1,
-      "price": 280.58,
-      "pnl": null,
-      "pnl_rate": null,
-      "strategy": "US_SWING",
-      "reason": "RSI적정(40.0) | MACD골든크로스 [us_pre_qty=0]",
-      "filled_at": "2026-11-23T14:58:20"
-    },
-    {
-      "stock_code": "TSM",
-      "stock_name": "TSM",
-      "side": "sell",
-      "quantity": 1,
-      "price": 365.93,
-      "pnl": 29.78,
-      "pnl_rate": 8.8591,
-      "strategy": "US_SWING",
-      "reason": "us_swing_trailing",
-      "filled_at": "2026-11-23T14:45:22"
     }
   ]
 }
