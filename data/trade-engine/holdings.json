@@ -1,25 +1,14 @@
 {
-  "exported_at": "2026-12-01T07:00:00.698137+00:00",
+  "exported_at": "2026-12-02T07:00:00.749279+00:00",
   "holdings": [
-    {
-      "stock_code": "GOOGL",
-      "stock_name": "GOOGL",
-      "quantity": 1,
-      "avg_price": 280.58,
-      "current_price": 295.17,
-      "unrealized_pnl": 14.59,
-      "unrealized_pnl_rate": 5.1999,
-      "strategy": "US_SWING",
-      "entry_date": "2026-11-23T14:58:17.125911"
-    },
     {
       "stock_code": "NVDA",
       "stock_name": "NVDA",
       "quantity": 3,
       "avg_price": 148.33,
-      "current_price": 152.435,
-      "unrealized_pnl": 12.31,
-      "unrealized_pnl_rate": 2.7675,
+      "current_price": 156.245,
+      "unrealized_pnl": 23.74,
+      "unrealized_pnl_rate": 5.3361,
       "strategy": "US_SWING",
       "entry_date": "2026-11-30T14:35:15.237184"
     },
@@ -28,20 +17,31 @@
       "stock_name": "TSM",
       "quantity": 1,
       "avg_price": 367.32,
-      "current_price": 365.075,
-      "unrealized_pnl": -2.25,
-      "unrealized_pnl_rate": -0.6112,
+      "current_price": 377.92,
+      "unrealized_pnl": 10.6,
+      "unrealized_pnl_rate": 2.8858,
       "strategy": "US_SWING",
       "entry_date": "2026-11-30T14:35:19.697473"
+    },
+    {
+      "stock_code": "MSFT",
+      "stock_name": "MSFT",
+      "quantity": 1,
+      "avg_price": 477.12,
+      "current_price": 475.35,
+      "unrealized_pnl": -1.77,
+      "unrealized_pnl_rate": -0.371,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-01T15:37:14.862582"
     },
     {
       "stock_code": "AAPL",
       "stock_name": "AAPL",
       "quantity": 1,
       "avg_price": 357.65,
-      "current_price": 353.6,
-      "unrealized_pnl": -4.05,
-      "unrealized_pnl_rate": -1.1324,
+      "current_price": 351.03,
+      "unrealized_pnl": -6.62,
+      "unrealized_pnl_rate": -1.851,
       "strategy": "US_SWING",
       "entry_date": "2026-11-27T14:35:14.734361"
     }
