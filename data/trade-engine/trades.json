@@ -1,6 +1,54 @@
 {
-  "exported_at": "2026-12-02T07:00:00.764755+00:00",
+  "exported_at": "2026-12-03T07:00:00.726589+00:00",
   "trades": [
+    {
+      "stock_code": "TSM",
+      "stock_name": "TSM",
+      "side": "sell",
+      "quantity": 1,
+      "price": 368.03,
+      "pnl": 0.71,
+      "pnl_rate": 0.1933,
+      "strategy": "US_SWING",
+      "reason": "us_swing_trailing",
+      "filled_at": "2026-12-02T15:20:15"
+    },
+    {
+      "stock_code": "XOM",
+      "stock_name": "XOM",
+      "side": "buy",
+      "quantity": 2,
+      "price": 164.14,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(47.6) | MACD골든크로스 [us_pre_qty=0]",
+      "filled_at": "2026-12-02T14:35:23"
+    },
+    {
+      "stock_code": "V",
+      "stock_name": "V",
+      "side": "buy",
+      "quantity": 1,
+      "price": 429.77,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(60.7) | MACD골든크로스 [us_pre_qty=0]",
+      "filled_at": "2026-12-02T14:35:18"
+    },
+    {
+      "stock_code": "NVDA",
+      "stock_name": "NVDA",
+      "side": "sell",
+      "quantity": 3,
+      "price": 153.18,
+      "pnl": 14.55,
+      "pnl_rate": 3.2697,
+      "strategy": "US_SWING",
+      "reason": "us_swing_trailing",
+      "filled_at": "2026-12-02T14:30:15"
+    },
     {
       "stock_code": "MSFT",
       "stock_name": "MSFT",
@@ -108,18 +156,6 @@
       "strategy": "US_SWING",
       "reason": "us_swing_time_exit",
       "filled_at": "2026-11-27T14:30:15"
-    },
-    {
-      "stock_code": "MU",
-      "stock_name": "MU",
-      "side": "buy",
-      "quantity": 1,
-      "price": 549.23,
-      "pnl": null,
-      "pnl_rate": null,
-      "strategy": "US_SWING",
-      "reason": "RSI적정(32.9) | RSI과매도 | BB하단근접 [us_pre_qty=0]",
-      "filled_at": "2026-11-25T16:44:18"
     }
   ]
 }
