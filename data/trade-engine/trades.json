@@ -1,6 +1,18 @@
 {
-  "exported_at": "2026-12-03T07:00:00.726589+00:00",
+  "exported_at": "2026-12-04T07:00:00.721834+00:00",
   "trades": [
+    {
+      "stock_code": "AMD",
+      "stock_name": "AMD",
+      "side": "buy",
+      "quantity": 1,
+      "price": 472.88,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(48.3) | MACD골든크로스 [us_pre_qty=0]",
+      "filled_at": "2026-12-03T14:35:17"
+    },
     {
       "stock_code": "TSM",
       "stock_name": "TSM",
