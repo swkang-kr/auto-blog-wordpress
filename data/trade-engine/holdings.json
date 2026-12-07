@@ -1,25 +1,14 @@
 {
-  "exported_at": "2026-12-04T07:00:00.703762+00:00",
+  "exported_at": "2026-12-07T07:00:00.703914+00:00",
   "holdings": [
-    {
-      "stock_code": "AMD",
-      "stock_name": "AMD",
-      "quantity": 1,
-      "avg_price": 472.88,
-      "current_price": 490.15,
-      "unrealized_pnl": 17.27,
-      "unrealized_pnl_rate": 3.6521,
-      "strategy": "US_SWING",
-      "entry_date": "2026-12-03T14:35:14.262948"
-    },
     {
       "stock_code": "V",
       "stock_name": "V",
       "quantity": 1,
       "avg_price": 429.77,
-      "current_price": 430.07,
-      "unrealized_pnl": 0.3,
-      "unrealized_pnl_rate": 0.0698,
+      "current_price": 431.215,
+      "unrealized_pnl": 1.44,
+      "unrealized_pnl_rate": 0.3362,
       "strategy": "US_SWING",
       "entry_date": "2026-12-02T14:35:15.546222"
     },
@@ -28,9 +17,9 @@
       "stock_name": "XOM",
       "quantity": 2,
       "avg_price": 164.14,
-      "current_price": 161.41,
-      "unrealized_pnl": -5.46,
-      "unrealized_pnl_rate": -1.6632,
+      "current_price": 162.3,
+      "unrealized_pnl": -3.68,
+      "unrealized_pnl_rate": -1.121,
       "strategy": "US_SWING",
       "entry_date": "2026-12-02T14:35:20.049450"
     },
@@ -39,22 +28,11 @@
       "stock_name": "MSFT",
       "quantity": 1,
       "avg_price": 477.12,
-      "current_price": 467.08,
-      "unrealized_pnl": -10.04,
-      "unrealized_pnl_rate": -2.1043,
+      "current_price": 450.44,
+      "unrealized_pnl": -26.68,
+      "unrealized_pnl_rate": -5.5919,
       "strategy": "US_SWING",
       "entry_date": "2026-12-01T15:37:14.862582"
-    },
-    {
-      "stock_code": "AAPL",
-      "stock_name": "AAPL",
-      "quantity": 1,
-      "avg_price": 357.65,
-      "current_price": 346.595,
-      "unrealized_pnl": -11.05,
-      "unrealized_pnl_rate": -3.091,
-      "strategy": "US_SWING",
-      "entry_date": "2026-11-27T14:35:14.734361"
     }
   ]
 }
