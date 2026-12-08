@@ -1,20 +1,20 @@
 {
-  "exported_at": "2026-12-07T07:00:01.441199+00:00",
+  "exported_at": "2026-12-08T07:00:01.332326+00:00",
   "total_candidates": 2,
-  "total_holdings": 3,
+  "total_holdings": 4,
   "candidates": [
     {
       "stock_code": "064400",
       "stock_name": "LG씨엔에스",
       "sector": "IT서비스",
       "signal_count": 30,
-      "avg_confidence": 0.9666999999999997,
+      "avg_confidence": 0.6332999999999999,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "reason": "MACD히스토그램↑ | RSI모멘텀(60) | 거래량4.5x | 거래량3x+ | MA정배열 | 주봉골든크로스 | 주봉MA20위",
+      "reason": "거래량3.5x | 거래량3x+ | MA정배열 | 주봉골든크로스 | 주봉MA20위",
       "price_at_signal": 0,
-      "signal_time": "2026-12-07T05:41:19.870334",
+      "signal_time": "2026-12-08T05:41:16.707363",
       "status": "매수 시그널"
     },
     {
@@ -38,6 +38,15 @@
       "avg_price": 477.12,
       "strategy": "US_SWING",
       "entry_date": "2026-12-01",
+      "status": "보유 중"
+    },
+    {
+      "stock_code": "NVDA",
+      "stock_name": "NVDA",
+      "quantity": 3,
+      "avg_price": 128.46,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-07",
       "status": "보유 중"
     },
     {

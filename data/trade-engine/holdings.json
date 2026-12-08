@@ -1,14 +1,25 @@
 {
-  "exported_at": "2026-12-07T07:00:00.703914+00:00",
+  "exported_at": "2026-12-08T07:00:00.730923+00:00",
   "holdings": [
+    {
+      "stock_code": "NVDA",
+      "stock_name": "NVDA",
+      "quantity": 3,
+      "avg_price": 128.46,
+      "current_price": 130.9169,
+      "unrealized_pnl": 7.37,
+      "unrealized_pnl_rate": 1.9126,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-07T14:35:14.203559"
+    },
     {
       "stock_code": "V",
       "stock_name": "V",
       "quantity": 1,
       "avg_price": 429.77,
-      "current_price": 431.215,
-      "unrealized_pnl": 1.44,
-      "unrealized_pnl_rate": 0.3362,
+      "current_price": 433.31,
+      "unrealized_pnl": 3.54,
+      "unrealized_pnl_rate": 0.8237,
       "strategy": "US_SWING",
       "entry_date": "2026-12-02T14:35:15.546222"
     },
@@ -17,9 +28,9 @@
       "stock_name": "XOM",
       "quantity": 2,
       "avg_price": 164.14,
-      "current_price": 162.3,
-      "unrealized_pnl": -3.68,
-      "unrealized_pnl_rate": -1.121,
+      "current_price": 161.98,
+      "unrealized_pnl": -4.32,
+      "unrealized_pnl_rate": -1.3159,
       "strategy": "US_SWING",
       "entry_date": "2026-12-02T14:35:20.049450"
     },
@@ -28,9 +39,9 @@
       "stock_name": "MSFT",
       "quantity": 1,
       "avg_price": 477.12,
-      "current_price": 450.44,
-      "unrealized_pnl": -26.68,
-      "unrealized_pnl_rate": -5.5919,
+      "current_price": 458.33,
+      "unrealized_pnl": -18.79,
+      "unrealized_pnl_rate": -3.9382,
       "strategy": "US_SWING",
       "entry_date": "2026-12-01T15:37:14.862582"
     }
