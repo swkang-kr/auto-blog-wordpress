@@ -1,6 +1,42 @@
 {
-  "exported_at": "2026-12-08T07:00:00.745088+00:00",
+  "exported_at": "2026-12-09T07:00:00.740450+00:00",
   "trades": [
+    {
+      "stock_code": "JPM",
+      "stock_name": "JPM",
+      "side": "buy",
+      "quantity": 1,
+      "price": 307.7,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(32.6) | RSI과매도 | BB하단근접 [us_pre_qty=0]",
+      "filled_at": "2026-12-08T15:40:17"
+    },
+    {
+      "stock_code": "AMZN",
+      "stock_name": "AMZN",
+      "side": "buy",
+      "quantity": 1,
+      "price": 259.89,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(52.1) | MACD골든크로스 [us_pre_qty=0]",
+      "filled_at": "2026-12-08T14:44:17"
+    },
+    {
+      "stock_code": "MSFT",
+      "stock_name": "MSFT",
+      "side": "sell",
+      "quantity": 1,
+      "price": 462.118,
+      "pnl": -15.0,
+      "pnl_rate": -3.1443,
+      "strategy": "US_SWING",
+      "reason": "us_swing_time_exit",
+      "filled_at": "2026-12-08T14:30:15"
+    },
     {
       "stock_code": "NVDA",
       "stock_name": "NVDA",
@@ -96,30 +132,6 @@
       "strategy": "US_SWING",
       "reason": "us_swing_trailing",
       "filled_at": "2026-12-02T14:30:15"
-    },
-    {
-      "stock_code": "MSFT",
-      "stock_name": "MSFT",
-      "side": "buy",
-      "quantity": 1,
-      "price": 477.12,
-      "pnl": null,
-      "pnl_rate": null,
-      "strategy": "US_SWING",
-      "reason": "RSI적정(34.5) | RSI과매도 | BB하단근접 [us_pre_qty=0]",
-      "filled_at": "2026-12-01T15:37:18"
-    },
-    {
-      "stock_code": "GOOGL",
-      "stock_name": "GOOGL",
-      "side": "sell",
-      "quantity": 1,
-      "price": 295.5936,
-      "pnl": 15.01,
-      "pnl_rate": 5.3509,
-      "strategy": "US_SWING",
-      "reason": "us_swing_time_exit",
-      "filled_at": "2026-12-01T14:30:15"
     }
   ]
 }

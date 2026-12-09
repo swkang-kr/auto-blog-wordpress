@@ -1,20 +1,20 @@
 {
-  "exported_at": "2026-12-08T07:00:01.332326+00:00",
+  "exported_at": "2026-12-09T07:00:01.305087+00:00",
   "total_candidates": 2,
-  "total_holdings": 4,
+  "total_holdings": 5,
   "candidates": [
     {
       "stock_code": "064400",
       "stock_name": "LG씨엔에스",
       "sector": "IT서비스",
       "signal_count": 30,
-      "avg_confidence": 0.6332999999999999,
+      "avg_confidence": 1.0,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "reason": "거래량3.5x | 거래량3x+ | MA정배열 | 주봉골든크로스 | 주봉MA20위",
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | 거래량2.2x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+2.8%vsKOSPI-1.4%) | 디커플링모멘텀",
       "price_at_signal": 0,
-      "signal_time": "2026-12-08T05:41:16.707363",
+      "signal_time": "2026-12-09T05:41:17.793115",
       "status": "매수 시그널"
     },
     {
@@ -32,12 +32,12 @@
   ],
   "holdings": [
     {
-      "stock_code": "MSFT",
-      "stock_name": "MSFT",
+      "stock_code": "AMZN",
+      "stock_name": "AMZN",
       "quantity": 1,
-      "avg_price": 477.12,
+      "avg_price": 259.89,
       "strategy": "US_SWING",
-      "entry_date": "2026-12-01",
+      "entry_date": "2026-12-08",
       "status": "보유 중"
     },
     {
@@ -56,6 +56,15 @@
       "avg_price": 429.77,
       "strategy": "US_SWING",
       "entry_date": "2026-12-02",
+      "status": "보유 중"
+    },
+    {
+      "stock_code": "JPM",
+      "stock_name": "JPM",
+      "quantity": 1,
+      "avg_price": 307.7,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-08",
       "status": "보유 중"
     },
     {
