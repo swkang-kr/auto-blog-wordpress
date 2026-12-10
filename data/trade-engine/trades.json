@@ -1,6 +1,42 @@
 {
-  "exported_at": "2026-12-09T07:00:00.740450+00:00",
+  "exported_at": "2026-12-10T07:00:00.722038+00:00",
   "trades": [
+    {
+      "stock_code": "NVDA",
+      "stock_name": "NVDA",
+      "side": "sell",
+      "quantity": 3,
+      "price": 129.45,
+      "pnl": 2.97,
+      "pnl_rate": 0.7707,
+      "strategy": "US_SWING",
+      "reason": "us_swing_trailing",
+      "filled_at": "2026-12-09T20:20:15"
+    },
+    {
+      "stock_code": "XOM",
+      "stock_name": "XOM",
+      "side": "sell",
+      "quantity": 2,
+      "price": 162.8,
+      "pnl": -2.68,
+      "pnl_rate": -0.8164,
+      "strategy": "US_SWING",
+      "reason": "us_swing_time_exit",
+      "filled_at": "2026-12-09T14:30:19"
+    },
+    {
+      "stock_code": "V",
+      "stock_name": "V",
+      "side": "sell",
+      "quantity": 1,
+      "price": 436.13,
+      "pnl": 6.36,
+      "pnl_rate": 1.4799,
+      "strategy": "US_SWING",
+      "reason": "us_swing_time_exit",
+      "filled_at": "2026-12-09T14:30:16"
+    },
     {
       "stock_code": "JPM",
       "stock_name": "JPM",
@@ -84,54 +120,6 @@
       "strategy": "US_SWING",
       "reason": "RSI적정(48.3) | MACD골든크로스 [us_pre_qty=0]",
       "filled_at": "2026-12-03T14:35:17"
-    },
-    {
-      "stock_code": "TSM",
-      "stock_name": "TSM",
-      "side": "sell",
-      "quantity": 1,
-      "price": 368.03,
-      "pnl": 0.71,
-      "pnl_rate": 0.1933,
-      "strategy": "US_SWING",
-      "reason": "us_swing_trailing",
-      "filled_at": "2026-12-02T15:20:15"
-    },
-    {
-      "stock_code": "XOM",
-      "stock_name": "XOM",
-      "side": "buy",
-      "quantity": 2,
-      "price": 164.14,
-      "pnl": null,
-      "pnl_rate": null,
-      "strategy": "US_SWING",
-      "reason": "RSI적정(47.6) | MACD골든크로스 [us_pre_qty=0]",
-      "filled_at": "2026-12-02T14:35:23"
-    },
-    {
-      "stock_code": "V",
-      "stock_name": "V",
-      "side": "buy",
-      "quantity": 1,
-      "price": 429.77,
-      "pnl": null,
-      "pnl_rate": null,
-      "strategy": "US_SWING",
-      "reason": "RSI적정(60.7) | MACD골든크로스 [us_pre_qty=0]",
-      "filled_at": "2026-12-02T14:35:18"
-    },
-    {
-      "stock_code": "NVDA",
-      "stock_name": "NVDA",
-      "side": "sell",
-      "quantity": 3,
-      "price": 153.18,
-      "pnl": 14.55,
-      "pnl_rate": 3.2697,
-      "strategy": "US_SWING",
-      "reason": "us_swing_trailing",
-      "filled_at": "2026-12-02T14:30:15"
     }
   ]
 }

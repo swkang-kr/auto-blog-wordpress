@@ -1,7 +1,16 @@
 {
-  "exported_at": "2026-12-09T07:00:00.675662+00:00",
+  "exported_at": "2026-12-10T07:00:00.663102+00:00",
   "period": "30d",
   "daily_performance": [
+    {
+      "date": "20261210",
+      "pnl": 0,
+      "pnl_rate": 0,
+      "trade_count": 0,
+      "win_count": 0,
+      "sharpe": -0.05242,
+      "mdd": -18.0041
+    },
     {
       "date": "20261209",
       "pnl": 0,
@@ -262,22 +271,13 @@
       "win_count": 3,
       "sharpe": 2.783506,
       "mdd": -4.9839
-    },
-    {
-      "date": "20260921",
-      "pnl": -81870.0,
-      "pnl_rate": -0.0839,
-      "trade_count": 0,
-      "win_count": 0,
-      "sharpe": 2.828972,
-      "mdd": -4.9839
     }
   ],
   "summary": {
-    "total_pnl": -338854.0,
+    "total_pnl": -256984.0,
     "total_trades": 7,
     "win_rate": 57.1,
-    "avg_daily_pnl": -11295.0,
+    "avg_daily_pnl": -8566.0,
     "best_day": 64726.0,
     "worst_day": -225556.0
   }

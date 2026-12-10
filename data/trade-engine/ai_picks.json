@@ -1,20 +1,34 @@
 {
-  "exported_at": "2026-12-09T07:00:01.305087+00:00",
-  "total_candidates": 2,
-  "total_holdings": 5,
+  "exported_at": "2026-12-10T07:00:01.248252+00:00",
+  "total_candidates": 3,
+  "total_holdings": 2,
   "candidates": [
     {
-      "stock_code": "064400",
-      "stock_name": "LG씨엔에스",
-      "sector": "IT서비스",
-      "signal_count": 30,
-      "avg_confidence": 1.0,
+      "stock_code": "277810",
+      "stock_name": "레인보우로보틱스",
+      "sector": "기계",
+      "signal_count": 17,
+      "avg_confidence": 0.7304,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | 거래량2.2x | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+2.8%vsKOSPI-1.4%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | RSI모멘텀(62) | MA정배열 | 캔들슈팅스타(약세) | 주봉골든크로스 | 주봉MA20위",
       "price_at_signal": 0,
-      "signal_time": "2026-12-09T05:41:17.793115",
+      "signal_time": "2026-12-10T05:54:15.887673",
+      "status": "매수 시그널"
+    },
+    {
+      "stock_code": "012330",
+      "stock_name": "현대모비스",
+      "sector": "자동차부품",
+      "signal_count": 13,
+      "avg_confidence": 0.5833000000000003,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
+      "price_at_signal": 0,
+      "signal_time": "2026-12-10T05:54:15.887699",
       "status": "매수 시그널"
     },
     {
@@ -41,39 +55,12 @@
       "status": "보유 중"
     },
     {
-      "stock_code": "NVDA",
-      "stock_name": "NVDA",
-      "quantity": 3,
-      "avg_price": 128.46,
-      "strategy": "US_SWING",
-      "entry_date": "2026-12-07",
-      "status": "보유 중"
-    },
-    {
-      "stock_code": "V",
-      "stock_name": "V",
-      "quantity": 1,
-      "avg_price": 429.77,
-      "strategy": "US_SWING",
-      "entry_date": "2026-12-02",
-      "status": "보유 중"
-    },
-    {
       "stock_code": "JPM",
       "stock_name": "JPM",
       "quantity": 1,
       "avg_price": 307.7,
       "strategy": "US_SWING",
       "entry_date": "2026-12-08",
-      "status": "보유 중"
-    },
-    {
-      "stock_code": "XOM",
-      "stock_name": "XOM",
-      "quantity": 2,
-      "avg_price": 164.14,
-      "strategy": "US_SWING",
-      "entry_date": "2026-12-02",
       "status": "보유 중"
     }
   ]
