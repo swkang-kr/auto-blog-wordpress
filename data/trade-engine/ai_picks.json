@@ -1,34 +1,34 @@
 {
-  "exported_at": "2026-12-10T07:00:01.248252+00:00",
+  "exported_at": "2026-12-11T07:00:01.217708+00:00",
   "total_candidates": 3,
-  "total_holdings": 2,
+  "total_holdings": 5,
   "candidates": [
     {
       "stock_code": "277810",
       "stock_name": "레인보우로보틱스",
       "sector": "기계",
-      "signal_count": 17,
-      "avg_confidence": 0.7304,
+      "signal_count": 15,
+      "avg_confidence": 0.56668,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "reason": "2일연속상승 | RSI모멘텀(62) | MA정배열 | 캔들슈팅스타(약세) | 주봉골든크로스 | 주봉MA20위",
+      "reason": "MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(-0.7%vsKOSPI-5.0%)",
       "price_at_signal": 0,
-      "signal_time": "2026-12-10T05:54:15.887673",
+      "signal_time": "2026-12-11T05:56:15.800260",
       "status": "매수 시그널"
     },
     {
       "stock_code": "012330",
       "stock_name": "현대모비스",
       "sector": "자동차부품",
-      "signal_count": 13,
-      "avg_confidence": 0.5833000000000003,
+      "signal_count": 15,
+      "avg_confidence": 0.85,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(61) | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래",
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(62) | 거래량2.2x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+1.8%vsKOSPI-5.0%) | 디커플링모멘텀",
       "price_at_signal": 0,
-      "signal_time": "2026-12-10T05:54:15.887699",
+      "signal_time": "2026-12-11T05:56:15.800234",
       "status": "매수 시그널"
     },
     {
@@ -55,12 +55,39 @@
       "status": "보유 중"
     },
     {
+      "stock_code": "MSFT",
+      "stock_name": "MSFT",
+      "quantity": 1,
+      "avg_price": 449.63,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-10",
+      "status": "보유 중"
+    },
+    {
+      "stock_code": "AVGO",
+      "stock_name": "AVGO",
+      "quantity": 1,
+      "avg_price": 330.24,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-10",
+      "status": "보유 중"
+    },
+    {
       "stock_code": "JPM",
       "stock_name": "JPM",
       "quantity": 1,
       "avg_price": 307.7,
       "strategy": "US_SWING",
       "entry_date": "2026-12-08",
+      "status": "보유 중"
+    },
+    {
+      "stock_code": "NVDA",
+      "stock_name": "NVDA",
+      "quantity": 3,
+      "avg_price": 132.12,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-10",
       "status": "보유 중"
     }
   ]

@@ -1,6 +1,42 @@
 {
-  "exported_at": "2026-12-10T07:00:00.722038+00:00",
+  "exported_at": "2026-12-11T07:00:00.716386+00:00",
   "trades": [
+    {
+      "stock_code": "MSFT",
+      "stock_name": "MSFT",
+      "side": "buy",
+      "quantity": 1,
+      "price": 449.63,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(34.0) | RSI과매도 | BB하단근접 [us_pre_qty=0]",
+      "filled_at": "2026-12-10T16:37:17"
+    },
+    {
+      "stock_code": "AVGO",
+      "stock_name": "AVGO",
+      "side": "buy",
+      "quantity": 1,
+      "price": 330.24,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(51.3) | MACD골든크로스 [us_pre_qty=0]",
+      "filled_at": "2026-12-10T15:23:18"
+    },
+    {
+      "stock_code": "NVDA",
+      "stock_name": "NVDA",
+      "side": "buy",
+      "quantity": 3,
+      "price": 132.12,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(33.4) | RSI과매도 | MACD골든크로스 [us_pre_qty=0]",
+      "filled_at": "2026-12-10T14:38:17"
+    },
     {
       "stock_code": "NVDA",
       "stock_name": "NVDA",
@@ -108,18 +144,6 @@
       "strategy": "US_SWING",
       "reason": "us_swing_time_exit",
       "filled_at": "2026-12-04T14:30:15"
-    },
-    {
-      "stock_code": "AMD",
-      "stock_name": "AMD",
-      "side": "buy",
-      "quantity": 1,
-      "price": 472.88,
-      "pnl": null,
-      "pnl_rate": null,
-      "strategy": "US_SWING",
-      "reason": "RSI적정(48.3) | MACD골든크로스 [us_pre_qty=0]",
-      "filled_at": "2026-12-03T14:35:17"
     }
   ]
 }

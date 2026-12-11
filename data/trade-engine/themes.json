@@ -1,108 +1,72 @@
 {
-  "exported_at": "2026-12-10T07:00:00.967866+00:00",
-  "date": "20261210",
+  "exported_at": "2026-12-11T07:00:00.961382+00:00",
+  "date": "20261211",
   "hot_themes": [
     {
+      "name": "애플페이",
+      "change_rate": 1.61
+    },
+    {
+      "name": "육계",
+      "change_rate": 1.14
+    },
+    {
+      "name": "항공/저가 항공사(LCC)",
+      "change_rate": 0.45
+    },
+    {
+      "name": "미디어(방송/신문)",
+      "change_rate": 0.34
+    },
+    {
+      "name": "CCTV＆DVR",
+      "change_rate": 0.14
+    },
+    {
       "name": "캐릭터상품",
-      "change_rate": 5.49
-    },
-    {
-      "name": "딥페이크(deepfake)",
-      "change_rate": 4.88
-    },
-    {
-      "name": "뉴로모픽 반도체",
-      "change_rate": 4.7
-    },
-    {
-      "name": "피지컬 AI/휴머노이드 로봇",
-      "change_rate": 4.34
-    },
-    {
-      "name": "NI(네트워크통합)",
-      "change_rate": 4.27
-    },
-    {
-      "name": "전자결제(전자화폐)",
-      "change_rate": 4.25
-    },
-    {
-      "name": "웹툰",
-      "change_rate": 3.99
-    },
-    {
-      "name": "광통신(광케이블/광섬유 등)",
-      "change_rate": 3.83
-    },
-    {
-      "name": "귀금속(금/은)",
-      "change_rate": 3.49
-    },
-    {
-      "name": "반도체 대표주(생산)",
-      "change_rate": 3.32
-    },
-    {
-      "name": "스테이블코인",
-      "change_rate": 3.3
-    },
-    {
-      "name": "퓨리오사AI",
-      "change_rate": 3.23
-    },
-    {
-      "name": "IT 대표주",
-      "change_rate": 3.22
-    },
-    {
-      "name": "LED장비",
-      "change_rate": 3.01
-    },
-    {
-      "name": "CXL(컴퓨트익스프레스링크)",
-      "change_rate": 2.87
+      "change_rate": 0.06
     }
   ],
   "cold_themes": [
     {
-      "name": "유심(USIM)",
-      "change_rate": -3.75
+      "name": "S7(삼성전자/SK하이닉스 등)",
+      "change_rate": -7.04
     },
     {
-      "name": "태풍 및 장마",
-      "change_rate": -1.75
+      "name": "반도체 기판(FC-BGA/PCB/MLB 등)",
+      "change_rate": -6.83
     },
     {
-      "name": "백화점",
-      "change_rate": -1.67
+      "name": "반도체 대표주(생산)",
+      "change_rate": -6.71
     },
     {
-      "name": "토스(toss)",
-      "change_rate": -1.57
+      "name": "전선",
+      "change_rate": -6.65
     },
     {
-      "name": "손해보험",
-      "change_rate": -1.51
+      "name": "소캠(SOCAMM)",
+      "change_rate": -5.88
     },
     {
-      "name": "철강 주요종목",
-      "change_rate": -1.47
+      "name": "뉴로모픽 반도체",
+      "change_rate": -5.51
     },
     {
-      "name": "그래핀",
-      "change_rate": -1.25
+      "name": "양자암호/양자컴퓨팅",
+      "change_rate": -5.44
     },
     {
-      "name": "서울고속버스터미널 재개발 수혜",
-      "change_rate": -1.18
+      "name": "IT 대표주",
+      "change_rate": -5.43
     },
     {
-      "name": "호텔/리조트",
-      "change_rate": -1.17
+      "name": "CXL(컴퓨트익스프레스링크)",
+      "change_rate": -5.31
     },
     {
-      "name": "해운",
-      "change_rate": -1.12
+      "name": "HBM(고대역폭메모리)",
+      "change_rate": -5.24
     }
   ]
 }

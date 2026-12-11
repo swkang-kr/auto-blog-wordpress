@@ -1,27 +1,60 @@
 {
-  "exported_at": "2026-12-10T07:00:00.706828+00:00",
+  "exported_at": "2026-12-11T07:00:00.698796+00:00",
   "holdings": [
     {
       "stock_code": "JPM",
       "stock_name": "JPM",
       "quantity": 1,
       "avg_price": 307.7,
-      "current_price": 312.81,
-      "unrealized_pnl": 5.11,
-      "unrealized_pnl_rate": 1.6607,
+      "current_price": 303.305,
+      "unrealized_pnl": -4.39,
+      "unrealized_pnl_rate": -1.4283,
       "strategy": "US_SWING",
       "entry_date": "2026-12-08T15:40:14.240980"
+    },
+    {
+      "stock_code": "MSFT",
+      "stock_name": "MSFT",
+      "quantity": 1,
+      "avg_price": 449.63,
+      "current_price": 441.66,
+      "unrealized_pnl": -7.97,
+      "unrealized_pnl_rate": -1.7726,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-10T16:37:14.187391"
+    },
+    {
+      "stock_code": "AVGO",
+      "stock_name": "AVGO",
+      "quantity": 1,
+      "avg_price": 330.24,
+      "current_price": 322.74,
+      "unrealized_pnl": -7.5,
+      "unrealized_pnl_rate": -2.2711,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-10T15:23:15.114749"
     },
     {
       "stock_code": "AMZN",
       "stock_name": "AMZN",
       "quantity": 1,
       "avg_price": 259.89,
-      "current_price": 257.52,
-      "unrealized_pnl": -2.37,
-      "unrealized_pnl_rate": -0.9119,
+      "current_price": 250.12,
+      "unrealized_pnl": -9.77,
+      "unrealized_pnl_rate": -3.7593,
       "strategy": "US_SWING",
       "entry_date": "2026-12-08T14:44:14.334137"
+    },
+    {
+      "stock_code": "NVDA",
+      "stock_name": "NVDA",
+      "quantity": 3,
+      "avg_price": 132.12,
+      "current_price": 125.225,
+      "unrealized_pnl": -20.69,
+      "unrealized_pnl_rate": -5.2187,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-10T14:38:14.094232"
     }
   ]
 }
