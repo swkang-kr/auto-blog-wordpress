@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-11T07:00:00.716386+00:00",
+  "exported_at": "2026-12-14T07:00:00.722246+00:00",
   "trades": [
     {
       "stock_code": "MSFT",
@@ -120,30 +120,6 @@
       "strategy": "US_SWING",
       "reason": "RSI적정(31.0) | RSI과매도 | BB하단근접 [us_pre_qty=0]",
       "filled_at": "2026-12-07T14:35:17"
-    },
-    {
-      "stock_code": "AMD",
-      "stock_name": "AMD",
-      "side": "sell",
-      "quantity": 1,
-      "price": 464.78,
-      "pnl": -8.1,
-      "pnl_rate": -1.7129,
-      "strategy": "US_SWING",
-      "reason": "us_swing_trailing",
-      "filled_at": "2026-12-04T14:30:19"
-    },
-    {
-      "stock_code": "AAPL",
-      "stock_name": "AAPL",
-      "side": "sell",
-      "quantity": 1,
-      "price": 349.75,
-      "pnl": -7.9,
-      "pnl_rate": -2.2089,
-      "strategy": "US_SWING",
-      "reason": "us_swing_time_exit",
-      "filled_at": "2026-12-04T14:30:15"
     }
   ]
 }

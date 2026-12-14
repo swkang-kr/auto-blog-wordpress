@@ -1,34 +1,20 @@
 {
-  "exported_at": "2026-12-11T07:00:01.217708+00:00",
-  "total_candidates": 3,
+  "exported_at": "2026-12-14T07:00:01.234375+00:00",
+  "total_candidates": 2,
   "total_holdings": 5,
   "candidates": [
     {
       "stock_code": "277810",
       "stock_name": "레인보우로보틱스",
       "sector": "기계",
-      "signal_count": 15,
-      "avg_confidence": 0.56668,
+      "signal_count": 30,
+      "avg_confidence": 0.9555733333333334,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "reason": "MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(-0.7%vsKOSPI-5.0%)",
+      "reason": "2일연속상승 | RSI모멘텀(65) | MA정배열 | 주봉골든크로스 | 주봉MA20위",
       "price_at_signal": 0,
-      "signal_time": "2026-12-11T05:56:15.800260",
-      "status": "매수 시그널"
-    },
-    {
-      "stock_code": "012330",
-      "stock_name": "현대모비스",
-      "sector": "자동차부품",
-      "signal_count": 15,
-      "avg_confidence": 0.85,
-      "strategies": [
-        "RSI+MACD(swing)"
-      ],
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(62) | 거래량2.2x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+1.8%vsKOSPI-5.0%) | 디커플링모멘텀",
-      "price_at_signal": 0,
-      "signal_time": "2026-12-11T05:56:15.800234",
+      "signal_time": "2026-12-14T05:41:15.651608",
       "status": "매수 시그널"
     },
     {
