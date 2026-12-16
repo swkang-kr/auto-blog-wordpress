@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-15T07:00:01.155824+00:00",
+  "exported_at": "2026-12-16T07:00:01.239338+00:00",
   "total_stocks": 12,
   "watchlist_all": [
     {
@@ -7,16 +7,16 @@
       "stock_name": "레인보우로보틱스",
       "market": "KOSPI",
       "sector": "기계",
-      "signal_count": 1169,
-      "buy_count": 1169,
+      "signal_count": 1170,
+      "buy_count": 1170,
       "sell_count": 0,
-      "avg_confidence": 0.7416012831479853,
+      "avg_confidence": 0.761907606837604,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "latest_reason": "MA정배열 | 캔들도지 | 주봉골든크로스 | 주봉MA20위",
+      "latest_reason": "RSI모멘텀(59) | MA정배열 | 주봉골든크로스 | 주봉MA20위",
       "latest_price": 0,
-      "latest_at": "2026-12-09T00:05:21.827163"
+      "latest_at": "2026-12-10T00:05:23.542462"
     },
     {
       "stock_code": "012330",
@@ -51,30 +51,14 @@
       "latest_at": "2026-12-10T00:05:23.542423"
     },
     {
-      "stock_code": "064400",
-      "stock_name": "LG씨엔에스",
+      "stock_code": "377300",
+      "stock_name": "카카오페이",
       "market": "KOSPI",
       "sector": "IT서비스",
       "signal_count": 419,
       "buy_count": 419,
       "sell_count": 0,
-      "avg_confidence": 1.0,
-      "strategies": [
-        "RSI+MACD(swing)"
-      ],
-      "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량3.9x | 거래량3x+ | MA정배열 | 캔들상승장악형(강) | 주봉골든크로스 | 주봉MA20위 | 상대강도(+3.6%vsKOSPI-1.6%) | 디커플링모멘텀",
-      "latest_price": 0,
-      "latest_at": "2026-12-09T00:05:21.827124"
-    },
-    {
-      "stock_code": "377300",
-      "stock_name": "카카오페이",
-      "market": "KOSPI",
-      "sector": "IT서비스",
-      "signal_count": 363,
-      "buy_count": 363,
-      "sell_count": 0,
-      "avg_confidence": 0.8498088154269963,
+      "avg_confidence": 0.8636171837708824,
       "strategies": [
         "RSI+MACD(swing)"
       ],
@@ -131,10 +115,26 @@
       "latest_at": "2026-12-14T00:05:28.271189"
     },
     {
-      "stock_code": "000880",
-      "stock_name": "한화",
+      "stock_code": "010950",
+      "stock_name": "S-Oil",
       "market": "KOSPI",
-      "sector": "",
+      "sector": "석유와가스",
+      "signal_count": 54,
+      "buy_count": 54,
+      "sell_count": 0,
+      "avg_confidence": 0.5740888888888889,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "latest_reason": "RSI반등(36) | RSI sweet(36) | 거래량2.2x | MA정배열 | EMA20하방 | 주봉데드크로스(-1.5) | 주봉RSI과매도(22) | 주봉MA20아래 | 상대강도(+0.8%vsKOSPI-2.7%)",
+      "latest_price": 0,
+      "latest_at": "2026-12-16T00:05:22.946204"
+    },
+    {
+      "stock_code": "064400",
+      "stock_name": "LG씨엔에스",
+      "market": "KOSPI",
+      "sector": "IT서비스",
       "signal_count": 54,
       "buy_count": 54,
       "sell_count": 0,
@@ -142,9 +142,9 @@
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | 거래량2.2x | MA정배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+2.1%vsKOSPI-1.6%) | 디커플링모멘텀",
+      "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | 거래량2.5x | MA정배열 | 주봉골든크로스 | 주봉MA20위",
       "latest_price": 0,
-      "latest_at": "2026-12-09T00:05:21.827150"
+      "latest_at": "2026-12-10T00:05:23.542383"
     },
     {
       "stock_code": "267250",
@@ -179,20 +179,20 @@
       "latest_at": "2026-12-15T00:05:24.664666"
     },
     {
-      "stock_code": "078930",
-      "stock_name": "GS",
+      "stock_code": "042700",
+      "stock_name": "한미반도체",
       "market": "KOSPI",
-      "sector": "",
-      "signal_count": 6,
-      "buy_count": 6,
+      "sector": "반도체와반도체장비",
+      "signal_count": 25,
+      "buy_count": 25,
       "sell_count": 0,
       "avg_confidence": 0.5,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "latest_reason": "MACD히스토그램↑ | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(-0.4%vsKOSPI-1.6%) | 디커플링모멘텀",
+      "latest_reason": "2일연속상승 | MA정배열 | EMA20하방 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+0.1%vsKOSPI-2.7%) | 디커플링모멘텀",
       "latest_price": 0,
-      "latest_at": "2026-12-09T00:05:21.827174"
+      "latest_at": "2026-12-16T00:05:22.946214"
     }
   ],
   "by_niche": {
@@ -244,6 +244,22 @@
         "latest_reason": "MACD히스토그램↑ | RSI모멘텀(67) | MA정배열 | 주봉골든크로스 | 주봉MA20위",
         "latest_price": 0,
         "latest_at": "2026-12-10T00:05:23.542434"
+      },
+      {
+        "stock_code": "010950",
+        "stock_name": "S-Oil",
+        "market": "KOSPI",
+        "sector": "석유와가스",
+        "signal_count": 54,
+        "buy_count": 54,
+        "sell_count": 0,
+        "avg_confidence": 0.5740888888888889,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "RSI반등(36) | RSI sweet(36) | 거래량2.2x | MA정배열 | EMA20하방 | 주봉데드크로스(-1.5) | 주봉RSI과매도(22) | 주봉MA20아래 | 상대강도(+0.8%vsKOSPI-2.7%)",
+        "latest_price": 0,
+        "latest_at": "2026-12-16T00:05:22.946204"
       }
     ],
     "업종분석": [
@@ -252,42 +268,26 @@
         "stock_name": "레인보우로보틱스",
         "market": "KOSPI",
         "sector": "기계",
-        "signal_count": 1169,
-        "buy_count": 1169,
+        "signal_count": 1170,
+        "buy_count": 1170,
         "sell_count": 0,
-        "avg_confidence": 0.7416012831479853,
+        "avg_confidence": 0.761907606837604,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "MA정배열 | 캔들도지 | 주봉골든크로스 | 주봉MA20위",
+        "latest_reason": "RSI모멘텀(59) | MA정배열 | 주봉골든크로스 | 주봉MA20위",
         "latest_price": 0,
-        "latest_at": "2026-12-09T00:05:21.827163"
-      },
-      {
-        "stock_code": "064400",
-        "stock_name": "LG씨엔에스",
-        "market": "KOSPI",
-        "sector": "IT서비스",
-        "signal_count": 419,
-        "buy_count": 419,
-        "sell_count": 0,
-        "avg_confidence": 1.0,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량3.9x | 거래량3x+ | MA정배열 | 캔들상승장악형(강) | 주봉골든크로스 | 주봉MA20위 | 상대강도(+3.6%vsKOSPI-1.6%) | 디커플링모멘텀",
-        "latest_price": 0,
-        "latest_at": "2026-12-09T00:05:21.827124"
+        "latest_at": "2026-12-10T00:05:23.542462"
       },
       {
         "stock_code": "377300",
         "stock_name": "카카오페이",
         "market": "KOSPI",
         "sector": "IT서비스",
-        "signal_count": 363,
-        "buy_count": 363,
+        "signal_count": 419,
+        "buy_count": 419,
         "sell_count": 0,
-        "avg_confidence": 0.8498088154269963,
+        "avg_confidence": 0.8636171837708824,
         "strategies": [
           "RSI+MACD(swing)"
         ],
@@ -328,10 +328,10 @@
         "latest_at": "2026-12-14T00:05:28.271189"
       },
       {
-        "stock_code": "000880",
-        "stock_name": "한화",
+        "stock_code": "064400",
+        "stock_name": "LG씨엔에스",
         "market": "KOSPI",
-        "sector": "",
+        "sector": "IT서비스",
         "signal_count": 54,
         "buy_count": 54,
         "sell_count": 0,
@@ -339,9 +339,9 @@
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | 거래량2.2x | MA정배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+2.1%vsKOSPI-1.6%) | 디커플링모멘텀",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | 거래량2.5x | MA정배열 | 주봉골든크로스 | 주봉MA20위",
         "latest_price": 0,
-        "latest_at": "2026-12-09T00:05:21.827150"
+        "latest_at": "2026-12-10T00:05:23.542383"
       },
       {
         "stock_code": "267250",
@@ -376,20 +376,20 @@
         "latest_at": "2026-12-15T00:05:24.664666"
       },
       {
-        "stock_code": "078930",
-        "stock_name": "GS",
+        "stock_code": "042700",
+        "stock_name": "한미반도체",
         "market": "KOSPI",
-        "sector": "",
-        "signal_count": 6,
-        "buy_count": 6,
+        "sector": "반도체와반도체장비",
+        "signal_count": 25,
+        "buy_count": 25,
         "sell_count": 0,
         "avg_confidence": 0.5,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "MACD히스토그램↑ | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(-0.4%vsKOSPI-1.6%) | 디커플링모멘텀",
+        "latest_reason": "2일연속상승 | MA정배열 | EMA20하방 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+0.1%vsKOSPI-2.7%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-12-09T00:05:21.827174"
+        "latest_at": "2026-12-16T00:05:22.946214"
       }
     ],
     "테마분석": [
@@ -398,16 +398,16 @@
         "stock_name": "레인보우로보틱스",
         "market": "KOSPI",
         "sector": "기계",
-        "signal_count": 1169,
-        "buy_count": 1169,
+        "signal_count": 1170,
+        "buy_count": 1170,
         "sell_count": 0,
-        "avg_confidence": 0.7416012831479853,
+        "avg_confidence": 0.761907606837604,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "MA정배열 | 캔들도지 | 주봉골든크로스 | 주봉MA20위",
+        "latest_reason": "RSI모멘텀(59) | MA정배열 | 주봉골든크로스 | 주봉MA20위",
         "latest_price": 0,
-        "latest_at": "2026-12-09T00:05:21.827163"
+        "latest_at": "2026-12-10T00:05:23.542462"
       },
       {
         "stock_code": "012330",
@@ -442,30 +442,14 @@
         "latest_at": "2026-12-10T00:05:23.542423"
       },
       {
-        "stock_code": "064400",
-        "stock_name": "LG씨엔에스",
+        "stock_code": "377300",
+        "stock_name": "카카오페이",
         "market": "KOSPI",
         "sector": "IT서비스",
         "signal_count": 419,
         "buy_count": 419,
         "sell_count": 0,
-        "avg_confidence": 1.0,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량3.9x | 거래량3x+ | MA정배열 | 캔들상승장악형(강) | 주봉골든크로스 | 주봉MA20위 | 상대강도(+3.6%vsKOSPI-1.6%) | 디커플링모멘텀",
-        "latest_price": 0,
-        "latest_at": "2026-12-09T00:05:21.827124"
-      },
-      {
-        "stock_code": "377300",
-        "stock_name": "카카오페이",
-        "market": "KOSPI",
-        "sector": "IT서비스",
-        "signal_count": 363,
-        "buy_count": 363,
-        "sell_count": 0,
-        "avg_confidence": 0.8498088154269963,
+        "avg_confidence": 0.8636171837708824,
         "strategies": [
           "RSI+MACD(swing)"
         ],
@@ -522,10 +506,26 @@
         "latest_at": "2026-12-14T00:05:28.271189"
       },
       {
-        "stock_code": "000880",
-        "stock_name": "한화",
+        "stock_code": "010950",
+        "stock_name": "S-Oil",
         "market": "KOSPI",
-        "sector": "",
+        "sector": "석유와가스",
+        "signal_count": 54,
+        "buy_count": 54,
+        "sell_count": 0,
+        "avg_confidence": 0.5740888888888889,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "RSI반등(36) | RSI sweet(36) | 거래량2.2x | MA정배열 | EMA20하방 | 주봉데드크로스(-1.5) | 주봉RSI과매도(22) | 주봉MA20아래 | 상대강도(+0.8%vsKOSPI-2.7%)",
+        "latest_price": 0,
+        "latest_at": "2026-12-16T00:05:22.946204"
+      },
+      {
+        "stock_code": "064400",
+        "stock_name": "LG씨엔에스",
+        "market": "KOSPI",
+        "sector": "IT서비스",
         "signal_count": 54,
         "buy_count": 54,
         "sell_count": 0,
@@ -533,9 +533,9 @@
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | 거래량2.2x | MA정배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+2.1%vsKOSPI-1.6%) | 디커플링모멘텀",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | 거래량2.5x | MA정배열 | 주봉골든크로스 | 주봉MA20위",
         "latest_price": 0,
-        "latest_at": "2026-12-09T00:05:21.827150"
+        "latest_at": "2026-12-10T00:05:23.542383"
       },
       {
         "stock_code": "267250",
@@ -560,16 +560,16 @@
         "stock_name": "레인보우로보틱스",
         "market": "KOSPI",
         "sector": "기계",
-        "signal_count": 1169,
-        "buy_count": 1169,
+        "signal_count": 1170,
+        "buy_count": 1170,
         "sell_count": 0,
-        "avg_confidence": 0.7416012831479853,
+        "avg_confidence": 0.761907606837604,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "MA정배열 | 캔들도지 | 주봉골든크로스 | 주봉MA20위",
+        "latest_reason": "RSI모멘텀(59) | MA정배열 | 주봉골든크로스 | 주봉MA20위",
         "latest_price": 0,
-        "latest_at": "2026-12-09T00:05:21.827163"
+        "latest_at": "2026-12-10T00:05:23.542462"
       },
       {
         "stock_code": "012330",
@@ -604,30 +604,14 @@
         "latest_at": "2026-12-10T00:05:23.542423"
       },
       {
-        "stock_code": "064400",
-        "stock_name": "LG씨엔에스",
+        "stock_code": "377300",
+        "stock_name": "카카오페이",
         "market": "KOSPI",
         "sector": "IT서비스",
         "signal_count": 419,
         "buy_count": 419,
         "sell_count": 0,
-        "avg_confidence": 1.0,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(63) | 거래량3.9x | 거래량3x+ | MA정배열 | 캔들상승장악형(강) | 주봉골든크로스 | 주봉MA20위 | 상대강도(+3.6%vsKOSPI-1.6%) | 디커플링모멘텀",
-        "latest_price": 0,
-        "latest_at": "2026-12-09T00:05:21.827124"
-      },
-      {
-        "stock_code": "377300",
-        "stock_name": "카카오페이",
-        "market": "KOSPI",
-        "sector": "IT서비스",
-        "signal_count": 363,
-        "buy_count": 363,
-        "sell_count": 0,
-        "avg_confidence": 0.8498088154269963,
+        "avg_confidence": 0.8636171837708824,
         "strategies": [
           "RSI+MACD(swing)"
         ],
@@ -684,10 +668,26 @@
         "latest_at": "2026-12-14T00:05:28.271189"
       },
       {
-        "stock_code": "000880",
-        "stock_name": "한화",
+        "stock_code": "010950",
+        "stock_name": "S-Oil",
         "market": "KOSPI",
-        "sector": "",
+        "sector": "석유와가스",
+        "signal_count": 54,
+        "buy_count": 54,
+        "sell_count": 0,
+        "avg_confidence": 0.5740888888888889,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "RSI반등(36) | RSI sweet(36) | 거래량2.2x | MA정배열 | EMA20하방 | 주봉데드크로스(-1.5) | 주봉RSI과매도(22) | 주봉MA20아래 | 상대강도(+0.8%vsKOSPI-2.7%)",
+        "latest_price": 0,
+        "latest_at": "2026-12-16T00:05:22.946204"
+      },
+      {
+        "stock_code": "064400",
+        "stock_name": "LG씨엔에스",
+        "market": "KOSPI",
+        "sector": "IT서비스",
         "signal_count": 54,
         "buy_count": 54,
         "sell_count": 0,
@@ -695,9 +695,9 @@
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | 거래량2.2x | MA정배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(29) | 주봉MA20아래 | 상대강도(+2.1%vsKOSPI-1.6%) | 디커플링모멘텀",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(64) | 거래량2.5x | MA정배열 | 주봉골든크로스 | 주봉MA20위",
         "latest_price": 0,
-        "latest_at": "2026-12-09T00:05:21.827150"
+        "latest_at": "2026-12-10T00:05:23.542383"
       },
       {
         "stock_code": "267250",

@@ -1,18 +1,24 @@
 {
-  "exported_at": "2026-12-15T07:00:00.981597+00:00",
+  "exported_at": "2026-12-16T07:00:01.020935+00:00",
   "period": "20d",
   "summary": {
-    "foreign_net_total": -69854.0,
-    "institution_net_total": 3063.0,
-    "individual_net_total": -77102.0,
+    "foreign_net_total": -75863.0,
+    "institution_net_total": 222.0,
+    "individual_net_total": -72864.0,
     "dominant_buyer": "기관"
   },
   "daily": [
     {
+      "date": "20261216",
+      "foreign_net": -9418.0,
+      "institution_net": 2157.0,
+      "individual_net": -1982.0
+    },
+    {
       "date": "20261215",
-      "foreign_net": -28043.0,
-      "institution_net": 2995.0,
-      "individual_net": 16938.0
+      "foreign_net": -28032.0,
+      "institution_net": 2966.0,
+      "individual_net": 16957.0
     },
     {
       "date": "20261214",
@@ -121,12 +127,6 @@
       "foreign_net": -4046.0,
       "institution_net": 196.0,
       "individual_net": -667.0
-    },
-    {
-      "date": "20261118",
-      "foreign_net": -3398.0,
-      "institution_net": 4969.0,
-      "individual_net": -6201.0
     }
   ]
 }

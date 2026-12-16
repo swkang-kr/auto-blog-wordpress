@@ -1,16 +1,27 @@
 {
-  "exported_at": "2026-12-15T07:00:00.925412+00:00",
+  "exported_at": "2026-12-16T07:00:00.922140+00:00",
   "market_daily": [
+    {
+      "date": "20261216",
+      "kospi_change": 0.59,
+      "kosdaq_change": -1.08,
+      "foreign_net": -9418.0,
+      "institution_net": 2157.0,
+      "individual_net": -1982.0,
+      "hot_theme_count": 0,
+      "momentum_count": 0,
+      "crash_count": 0
+    },
     {
       "date": "20261215",
       "kospi_change": -2.36,
       "kosdaq_change": 0.86,
-      "foreign_net": -28043.0,
-      "institution_net": 2995.0,
-      "individual_net": 16938.0,
-      "hot_theme_count": 0,
-      "momentum_count": 0,
-      "crash_count": 0
+      "foreign_net": -28032.0,
+      "institution_net": 2966.0,
+      "individual_net": 16957.0,
+      "hot_theme_count": 3,
+      "momentum_count": 60,
+      "crash_count": 60
     },
     {
       "date": "20261214",
@@ -99,29 +110,18 @@
       "hot_theme_count": 117,
       "momentum_count": 60,
       "crash_count": 60
-    },
-    {
-      "date": "20261202",
-      "kospi_change": 1.22,
-      "kosdaq_change": 0.07,
-      "foreign_net": 9722.0,
-      "institution_net": -9926.0,
-      "individual_net": -8642.0,
-      "hot_theme_count": 9,
-      "momentum_count": 60,
-      "crash_count": 60
     }
   ],
   "headlines": [
-    "녹색철강 쓴 전기차에 구매 혜택을…\"시장 키울 인센티브 필요\"",
-    "코스피 5000선 턱걸이…2.36% 내린 5010.04 마감",
-    "코스피 5000선 턱걸이…2.36% 내린 5010.04 마감",
-    "코스피, 가까스로 오천피 사수",
-    "김성주 국민연금 이사장 \"기금형 퇴직연금, 공공기관부터\"",
-    "코스피, 내림세로 장 마감",
-    "코스피 내림세",
-    "SGC에너지, SGC그린파워 지분 47.4% 2000억원에 매각",
-    "코스피, 外人 2.8조 투매에 2.36% 하락…장 막판 5000선 회복",
-    "코스피 5000선 턱걸이…2.36% 내린 5010.04 마감"
+    "코스피, 5030선 반등 마감",
+    "[게시판] '성장·인컴에 투자'…미래운용, 은행권 상대 투자전략 세미나",
+    "코스피 급락 딛고 5030선 마감",
+    "\"너무 떨어졌나?\" 코스피, 저가 매수세에 반등…5030선 마감(종합)",
+    "[특징주] 은행주, 장중 급락세 딛고 상승 마감(종합0",
+    "[포토] 코스피 상승, 코스닥 하락",
+    "[마켓뷰] 소폭 반등한 코스피… 외국인 자금 이탈은 지속",
+    "'오천피' 회복한 코스피",
+    "[포토] 오늘의 증시는?",
+    "외국인 팔자에도…코스피, 기관 사자에 5000선 ‘턱걸이’ [시황]"
   ]
 }
