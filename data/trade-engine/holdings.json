@@ -1,36 +1,47 @@
 {
-  "exported_at": "2026-12-16T07:00:00.706613+00:00",
+  "exported_at": "2026-12-17T07:00:00.700514+00:00",
   "holdings": [
     {
-      "stock_code": "AAPL",
-      "stock_name": "AAPL",
+      "stock_code": "AMD",
+      "stock_name": "AMD",
       "quantity": 1,
-      "avg_price": 330.79,
-      "current_price": 328.225,
-      "unrealized_pnl": -2.56,
-      "unrealized_pnl_rate": -0.7754,
+      "avg_price": 439.88,
+      "current_price": 456.72,
+      "unrealized_pnl": 16.84,
+      "unrealized_pnl_rate": 3.8283,
       "strategy": "US_SWING",
-      "entry_date": "2026-12-15T14:56:13.871898"
+      "entry_date": "2026-12-16T14:35:14.207485"
     },
     {
       "stock_code": "JPM",
       "stock_name": "JPM",
       "quantity": 1,
       "avg_price": 293.78,
-      "current_price": 290.61,
-      "unrealized_pnl": -3.17,
-      "unrealized_pnl_rate": -1.079,
+      "current_price": 292.21,
+      "unrealized_pnl": -1.57,
+      "unrealized_pnl_rate": -0.5344,
       "strategy": "US_SWING",
       "entry_date": "2026-12-15T14:52:17.252962"
+    },
+    {
+      "stock_code": "AAPL",
+      "stock_name": "AAPL",
+      "quantity": 1,
+      "avg_price": 330.79,
+      "current_price": 327.355,
+      "unrealized_pnl": -3.44,
+      "unrealized_pnl_rate": -1.0384,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-15T14:56:13.871898"
     },
     {
       "stock_code": "XOM",
       "stock_name": "XOM",
       "quantity": 2,
       "avg_price": 151.06,
-      "current_price": 146.75,
-      "unrealized_pnl": -8.62,
-      "unrealized_pnl_rate": -2.8532,
+      "current_price": 146.8,
+      "unrealized_pnl": -8.52,
+      "unrealized_pnl_rate": -2.8201,
       "strategy": "US_SWING",
       "entry_date": "2026-12-14T17:02:17.195227"
     },
@@ -39,9 +50,9 @@
       "stock_name": "MSFT",
       "quantity": 1,
       "avg_price": 449.63,
-      "current_price": 422.6925,
-      "unrealized_pnl": -26.94,
-      "unrealized_pnl_rate": -5.991,
+      "current_price": 423.23,
+      "unrealized_pnl": -26.4,
+      "unrealized_pnl_rate": -5.8715,
       "strategy": "US_SWING",
       "entry_date": "2026-12-10T16:37:14.187391"
     }

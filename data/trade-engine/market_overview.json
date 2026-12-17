@@ -1,16 +1,27 @@
 {
-  "exported_at": "2026-12-16T07:00:00.922140+00:00",
+  "exported_at": "2026-12-17T07:00:00.929585+00:00",
   "market_daily": [
+    {
+      "date": "20261217",
+      "kospi_change": 2.26,
+      "kosdaq_change": 1.49,
+      "foreign_net": -4822.0,
+      "institution_net": 8374.0,
+      "individual_net": -3768.0,
+      "hot_theme_count": 0,
+      "momentum_count": 0,
+      "crash_count": 0
+    },
     {
       "date": "20261216",
       "kospi_change": 0.59,
       "kosdaq_change": -1.08,
-      "foreign_net": -9418.0,
-      "institution_net": 2157.0,
-      "individual_net": -1982.0,
-      "hot_theme_count": 0,
-      "momentum_count": 0,
-      "crash_count": 0
+      "foreign_net": -9307.0,
+      "institution_net": 2148.0,
+      "individual_net": -2082.0,
+      "hot_theme_count": 7,
+      "momentum_count": 60,
+      "crash_count": 56
     },
     {
       "date": "20261215",
@@ -99,29 +110,18 @@
       "hot_theme_count": 4,
       "momentum_count": 60,
       "crash_count": 60
-    },
-    {
-      "date": "20261203",
-      "kospi_change": 3.17,
-      "kosdaq_change": 3.27,
-      "foreign_net": 7234.0,
-      "institution_net": 7286.0,
-      "individual_net": -23866.0,
-      "hot_theme_count": 117,
-      "momentum_count": 60,
-      "crash_count": 60
     }
   ],
   "headlines": [
-    "코스피, 5030선 반등 마감",
-    "[게시판] '성장·인컴에 투자'…미래운용, 은행권 상대 투자전략 세미나",
-    "코스피 급락 딛고 5030선 마감",
-    "\"너무 떨어졌나?\" 코스피, 저가 매수세에 반등…5030선 마감(종합)",
-    "[특징주] 은행주, 장중 급락세 딛고 상승 마감(종합0",
-    "[포토] 코스피 상승, 코스닥 하락",
-    "[마켓뷰] 소폭 반등한 코스피… 외국인 자금 이탈은 지속",
-    "'오천피' 회복한 코스피",
-    "[포토] 오늘의 증시는?",
-    "외국인 팔자에도…코스피, 기관 사자에 5000선 ‘턱걸이’ [시황]"
+    "코스피, 기관 ‘사자’에 5150선 회복…외인·개미, 이틀 연속 동반 매도 [마켓시그널]",
+    "메리츠증권, MOUM에 트레이딩뷰 도입…투자 분석 기능 강화",
+    "코스피-코스닥, 상승 마감",
+    "크게 올랐던 환율 조정",
+    "코스피, 2%대 상승 5,100대 회복…코스닥 1.5%↑(종합)",
+    "코스피 5100선 되찾았다…美 기술주 훈풍에 '삼전닉스' 나란히 강세",
+    "5100선 회복한 코스피",
+    "상승 마감한 국내 증시",
+    "코스피 이틀 연속 상승",
+    "코스피·코스닥 상승 마감"
   ]
 }

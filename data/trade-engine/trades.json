@@ -1,6 +1,18 @@
 {
-  "exported_at": "2026-12-16T07:00:00.719680+00:00",
+  "exported_at": "2026-12-17T07:00:00.714610+00:00",
   "trades": [
+    {
+      "stock_code": "AMD",
+      "stock_name": "AMD",
+      "side": "buy",
+      "quantity": 1,
+      "price": 439.88,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(47.4) | MACD골든크로스 [us_pre_qty=0]",
+      "filled_at": "2026-12-16T14:35:17"
+    },
     {
       "stock_code": "NVDA",
       "stock_name": "NVDA",
@@ -120,42 +132,6 @@
       "strategy": "US_SWING",
       "reason": "RSI적정(33.4) | RSI과매도 | MACD골든크로스 [us_pre_qty=0]",
       "filled_at": "2026-12-10T14:38:17"
-    },
-    {
-      "stock_code": "NVDA",
-      "stock_name": "NVDA",
-      "side": "sell",
-      "quantity": 3,
-      "price": 129.45,
-      "pnl": 2.97,
-      "pnl_rate": 0.7707,
-      "strategy": "US_SWING",
-      "reason": "us_swing_trailing",
-      "filled_at": "2026-12-09T20:20:15"
-    },
-    {
-      "stock_code": "XOM",
-      "stock_name": "XOM",
-      "side": "sell",
-      "quantity": 2,
-      "price": 162.8,
-      "pnl": -2.68,
-      "pnl_rate": -0.8164,
-      "strategy": "US_SWING",
-      "reason": "us_swing_time_exit",
-      "filled_at": "2026-12-09T14:30:19"
-    },
-    {
-      "stock_code": "V",
-      "stock_name": "V",
-      "side": "sell",
-      "quantity": 1,
-      "price": 436.13,
-      "pnl": 6.36,
-      "pnl_rate": 1.4799,
-      "strategy": "US_SWING",
-      "reason": "us_swing_time_exit",
-      "filled_at": "2026-12-09T14:30:16"
     }
   ]
 }
