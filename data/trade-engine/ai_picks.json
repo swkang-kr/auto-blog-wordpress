@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-17T07:00:01.186209+00:00",
+  "exported_at": "2026-12-18T07:00:01.186842+00:00",
   "total_candidates": 2,
   "total_holdings": 5,
   "candidates": [
@@ -8,13 +8,13 @@
       "stock_name": "레인보우로보틱스",
       "sector": "기계",
       "signal_count": 30,
-      "avg_confidence": 0.6,
+      "avg_confidence": 0.7667,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "reason": "MA정배열 | 주봉골든크로스 | 주봉MA20위",
+      "reason": "MA정배열 | 캔들역해머(강) | 주봉골든크로스 | 주봉MA20위",
       "price_at_signal": 0,
-      "signal_time": "2026-12-17T02:27:15.817604",
+      "signal_time": "2026-12-18T05:41:15.677403",
       "status": "매수 시그널"
     },
     {
@@ -41,6 +41,15 @@
       "status": "보유 중"
     },
     {
+      "stock_code": "XOM",
+      "stock_name": "XOM",
+      "quantity": 2,
+      "avg_price": 151.06,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-14",
+      "status": "보유 중"
+    },
+    {
       "stock_code": "AAPL",
       "stock_name": "AAPL",
       "quantity": 1,
@@ -59,21 +68,12 @@
       "status": "보유 중"
     },
     {
-      "stock_code": "MSFT",
-      "stock_name": "MSFT",
+      "stock_code": "JNJ",
+      "stock_name": "JNJ",
       "quantity": 1,
-      "avg_price": 449.63,
+      "avg_price": 251.96,
       "strategy": "US_SWING",
-      "entry_date": "2026-12-10",
-      "status": "보유 중"
-    },
-    {
-      "stock_code": "XOM",
-      "stock_name": "XOM",
-      "quantity": 2,
-      "avg_price": 151.06,
-      "strategy": "US_SWING",
-      "entry_date": "2026-12-14",
+      "entry_date": "2026-12-17",
       "status": "보유 중"
     }
   ]

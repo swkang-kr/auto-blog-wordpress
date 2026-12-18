@@ -1,14 +1,14 @@
 {
-  "exported_at": "2026-12-17T07:00:00.700514+00:00",
+  "exported_at": "2026-12-18T07:00:00.723934+00:00",
   "holdings": [
     {
       "stock_code": "AMD",
       "stock_name": "AMD",
       "quantity": 1,
       "avg_price": 439.88,
-      "current_price": 456.72,
-      "unrealized_pnl": 16.84,
-      "unrealized_pnl_rate": 3.8283,
+      "current_price": 508.15,
+      "unrealized_pnl": 68.27,
+      "unrealized_pnl_rate": 15.5201,
       "strategy": "US_SWING",
       "entry_date": "2026-12-16T14:35:14.207485"
     },
@@ -17,20 +17,31 @@
       "stock_name": "JPM",
       "quantity": 1,
       "avg_price": 293.78,
-      "current_price": 292.21,
-      "unrealized_pnl": -1.57,
-      "unrealized_pnl_rate": -0.5344,
+      "current_price": 300.33,
+      "unrealized_pnl": 6.55,
+      "unrealized_pnl_rate": 2.2296,
       "strategy": "US_SWING",
       "entry_date": "2026-12-15T14:52:17.252962"
+    },
+    {
+      "stock_code": "JNJ",
+      "stock_name": "JNJ",
+      "quantity": 1,
+      "avg_price": 251.96,
+      "current_price": 252.72,
+      "unrealized_pnl": 0.76,
+      "unrealized_pnl_rate": 0.3016,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-17T14:35:14.773743"
     },
     {
       "stock_code": "AAPL",
       "stock_name": "AAPL",
       "quantity": 1,
       "avg_price": 330.79,
-      "current_price": 327.355,
-      "unrealized_pnl": -3.44,
-      "unrealized_pnl_rate": -1.0384,
+      "current_price": 328.29,
+      "unrealized_pnl": -2.5,
+      "unrealized_pnl_rate": -0.7558,
       "strategy": "US_SWING",
       "entry_date": "2026-12-15T14:56:13.871898"
     },
@@ -39,22 +50,11 @@
       "stock_name": "XOM",
       "quantity": 2,
       "avg_price": 151.06,
-      "current_price": 146.8,
-      "unrealized_pnl": -8.52,
-      "unrealized_pnl_rate": -2.8201,
+      "current_price": 149.815,
+      "unrealized_pnl": -2.49,
+      "unrealized_pnl_rate": -0.8242,
       "strategy": "US_SWING",
       "entry_date": "2026-12-14T17:02:17.195227"
-    },
-    {
-      "stock_code": "MSFT",
-      "stock_name": "MSFT",
-      "quantity": 1,
-      "avg_price": 449.63,
-      "current_price": 423.23,
-      "unrealized_pnl": -26.4,
-      "unrealized_pnl_rate": -5.8715,
-      "strategy": "US_SWING",
-      "entry_date": "2026-12-10T16:37:14.187391"
     }
   ]
 }

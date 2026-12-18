@@ -1,16 +1,27 @@
 {
-  "exported_at": "2026-12-17T07:00:00.929585+00:00",
+  "exported_at": "2026-12-18T07:00:00.941919+00:00",
   "market_daily": [
+    {
+      "date": "20261218",
+      "kospi_change": -0.06,
+      "kosdaq_change": 0.47,
+      "foreign_net": -2938.0,
+      "institution_net": 4228.0,
+      "individual_net": -2008.0,
+      "hot_theme_count": 0,
+      "momentum_count": 0,
+      "crash_count": 0
+    },
     {
       "date": "20261217",
       "kospi_change": 2.26,
       "kosdaq_change": 1.49,
-      "foreign_net": -4822.0,
+      "foreign_net": -4698.0,
       "institution_net": 8374.0,
-      "individual_net": -3768.0,
-      "hot_theme_count": 0,
-      "momentum_count": 0,
-      "crash_count": 0
+      "individual_net": -3893.0,
+      "hot_theme_count": 27,
+      "momentum_count": 60,
+      "crash_count": 60
     },
     {
       "date": "20261216",
@@ -99,29 +110,18 @@
       "hot_theme_count": 40,
       "momentum_count": 60,
       "crash_count": 60
-    },
-    {
-      "date": "20261204",
-      "kospi_change": -5.01,
-      "kosdaq_change": -5.92,
-      "foreign_net": -9939.0,
-      "institution_net": 4576.0,
-      "individual_net": -4021.0,
-      "hot_theme_count": 4,
-      "momentum_count": 60,
-      "crash_count": 60
     }
   ],
   "headlines": [
-    "코스피, 기관 ‘사자’에 5150선 회복…외인·개미, 이틀 연속 동반 매도 [마켓시그널]",
-    "메리츠증권, MOUM에 트레이딩뷰 도입…투자 분석 기능 강화",
-    "코스피-코스닥, 상승 마감",
-    "크게 올랐던 환율 조정",
-    "코스피, 2%대 상승 5,100대 회복…코스닥 1.5%↑(종합)",
-    "코스피 5100선 되찾았다…美 기술주 훈풍에 '삼전닉스' 나란히 강세",
-    "5100선 회복한 코스피",
-    "상승 마감한 국내 증시",
-    "코스피 이틀 연속 상승",
-    "코스피·코스닥 상승 마감"
+    "美 반도체 훈풍에도 외인 이탈…코스피 약보합 마감",
+    "외인 11거래일째 '팔자'…코스피, 5200선 터치 후 하락 마감",
+    "마이크론발 반도체 투심 '흔들'&#8943;코스피 '5150선' 제자리",
+    "코스피, 상승폭 반납하고 약보합 마감…코스닥은↑",
+    "삼전, 마이크론 '셀온' 영향속 소폭 하락…SK하이닉스는 강보합(종합)",
+    "코스피 소폭 하락세로 마감",
+    "마이크론發 악재에…'롤러코스터' 탄 코스피 약보합 마감",
+    "코스피 5150선, 코스닥 746선 마감",
+    "5,150선 마감한 코스피",
+    "방향 엇갈린 코스피·코스닥"
   ]
 }
