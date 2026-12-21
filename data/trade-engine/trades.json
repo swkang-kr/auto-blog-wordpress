@@ -1,6 +1,30 @@
 {
-  "exported_at": "2026-12-18T07:00:00.742179+00:00",
+  "exported_at": "2026-12-21T07:00:00.715307+00:00",
   "trades": [
+    {
+      "stock_code": "AMZN",
+      "stock_name": "AMZN",
+      "side": "buy",
+      "quantity": 1,
+      "price": 261.98,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(55.6) | MACD골든크로스 [us_pre_qty=0]",
+      "filled_at": "2026-12-18T15:04:21"
+    },
+    {
+      "stock_code": "AMD",
+      "stock_name": "AMD",
+      "side": "sell",
+      "quantity": 1,
+      "price": 494.71,
+      "pnl": 54.83,
+      "pnl_rate": 12.4648,
+      "strategy": "US_SWING",
+      "reason": "us_swing_trailing",
+      "filled_at": "2026-12-18T15:04:16"
+    },
     {
       "stock_code": "JNJ",
       "stock_name": "JNJ",
