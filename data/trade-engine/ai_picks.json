@@ -1,8 +1,50 @@
 {
-  "exported_at": "2026-12-21T07:00:01.180668+00:00",
-  "total_candidates": 1,
+  "exported_at": "2026-12-22T07:00:01.197211+00:00",
+  "total_candidates": 4,
   "total_holdings": 5,
   "candidates": [
+    {
+      "stock_code": "277810",
+      "stock_name": "레인보우로보틱스",
+      "sector": "기계",
+      "signal_count": 11,
+      "avg_confidence": 0.8333000000000002,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "reason": "RSI모멘텀(56) | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+3.2%vsKOSPI-1.3%)",
+      "price_at_signal": 0,
+      "signal_time": "2026-12-22T00:50:16.943137",
+      "status": "매수 시그널"
+    },
+    {
+      "stock_code": "018260",
+      "stock_name": "삼성에스디에스",
+      "sector": "",
+      "signal_count": 10,
+      "avg_confidence": 0.9667,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "reason": "RSI모멘텀(64) | MA정배열 | 캔들도지 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+1.4%vsKOSPI-1.3%)",
+      "price_at_signal": 0,
+      "signal_time": "2026-12-22T00:51:19.023059",
+      "status": "매수 시그널"
+    },
+    {
+      "stock_code": "005380",
+      "stock_name": "현대차",
+      "sector": "자동차",
+      "signal_count": 9,
+      "avg_confidence": 1.0,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(68) | 거래량3.2x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+14.4%vsKOSPI-1.3%) | 디커플링모멘텀",
+      "price_at_signal": 0,
+      "signal_time": "2026-12-22T00:51:19.023036",
+      "status": "매수 시그널"
+    },
     {
       "stock_code": "042700",
       "stock_name": "한미반도체",
@@ -54,12 +96,12 @@
       "status": "보유 중"
     },
     {
-      "stock_code": "XOM",
-      "stock_name": "XOM",
-      "quantity": 2,
-      "avg_price": 151.06,
+      "stock_code": "TSLA",
+      "stock_name": "TSLA",
+      "quantity": 1,
+      "avg_price": 402.31,
       "strategy": "US_SWING",
-      "entry_date": "2026-12-14",
+      "entry_date": "2026-12-21",
       "status": "보유 중"
     }
   ]

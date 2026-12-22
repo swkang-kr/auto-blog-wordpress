@@ -1,5 +1,5 @@
 {
-  "exported_at": "2026-12-21T07:00:01.136329+00:00",
+  "exported_at": "2026-12-22T07:00:01.154212+00:00",
   "total_stocks": 9,
   "watchlist_all": [
     {
@@ -7,32 +7,16 @@
       "stock_name": "레인보우로보틱스",
       "market": "KOSPI",
       "sector": "기계",
-      "signal_count": 493,
-      "buy_count": 493,
+      "signal_count": 495,
+      "buy_count": 495,
       "sell_count": 0,
-      "avg_confidence": 0.7919073022312341,
+      "avg_confidence": 0.7738890909090904,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "latest_reason": "2일연속상승 | RSI모멘텀(64) | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+0.7%vsKOSPI-1.5%) | 디커플링모멘텀",
+      "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(69) | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+8.0%vsKOSPI-2.7%) | 디커플링모멘텀",
       "latest_price": 0,
-      "latest_at": "2026-12-15T00:05:24.664619"
-    },
-    {
-      "stock_code": "377300",
-      "stock_name": "카카오페이",
-      "market": "KOSPI",
-      "sector": "IT서비스",
-      "signal_count": 419,
-      "buy_count": 419,
-      "sell_count": 0,
-      "avg_confidence": 0.8636171837708824,
-      "strategies": [
-        "RSI+MACD(swing)"
-      ],
-      "latest_reason": "MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.3x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+9.6%vsKOSPI-1.5%) | 디커플링모멘텀",
-      "latest_price": 0,
-      "latest_at": "2026-12-15T00:05:24.664657"
+      "latest_at": "2026-12-16T00:05:22.946165"
     },
     {
       "stock_code": "042700",
@@ -51,6 +35,54 @@
       "latest_at": "2026-12-16T00:05:22.946214"
     },
     {
+      "stock_code": "018260",
+      "stock_name": "삼성에스디에스",
+      "market": "KOSPI",
+      "sector": "",
+      "signal_count": 56,
+      "buy_count": 56,
+      "sell_count": 0,
+      "avg_confidence": 0.966700000000001,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "latest_reason": "RSI모멘텀(64) | MA정배열 | 캔들도지 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+1.4%vsKOSPI-0.1%)",
+      "latest_price": 0,
+      "latest_at": "2026-12-22T00:05:33.035635"
+    },
+    {
+      "stock_code": "377300",
+      "stock_name": "카카오페이",
+      "market": "KOSPI",
+      "sector": "IT서비스",
+      "signal_count": 56,
+      "buy_count": 56,
+      "sell_count": 0,
+      "avg_confidence": 0.9531250000000008,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(65) | 거래량3.8x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+2.5%vsKOSPI-2.7%) | 디커플링모멘텀",
+      "latest_price": 0,
+      "latest_at": "2026-12-16T00:05:22.946191"
+    },
+    {
+      "stock_code": "005380",
+      "stock_name": "현대차",
+      "market": "KOSPI",
+      "sector": "자동차",
+      "signal_count": 55,
+      "buy_count": 55,
+      "sell_count": 0,
+      "avg_confidence": 1.0,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(68) | 거래량3.2x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+14.4%vsKOSPI-0.1%) | 디커플링모멘텀",
+      "latest_price": 0,
+      "latest_at": "2026-12-22T00:05:33.035607"
+    },
+    {
       "stock_code": "010950",
       "stock_name": "S-Oil",
       "market": "KOSPI",
@@ -65,38 +97,6 @@
       "latest_reason": "RSI반등(36) | RSI sweet(36) | 거래량2.2x | MA정배열 | EMA20하방 | 주봉데드크로스(-1.5) | 주봉RSI과매도(22) | 주봉MA20아래 | 상대강도(+0.8%vsKOSPI-2.7%)",
       "latest_price": 0,
       "latest_at": "2026-12-16T00:05:22.946204"
-    },
-    {
-      "stock_code": "012330",
-      "stock_name": "현대모비스",
-      "market": "KOSPI",
-      "sector": "자동차부품",
-      "signal_count": 52,
-      "buy_count": 52,
-      "sell_count": 0,
-      "avg_confidence": 0.6346423076923073,
-      "strategies": [
-        "RSI+MACD(swing)"
-      ],
-      "latest_reason": "MACD히스토그램↑ | RSI모멘텀(62) | 거래량2.2x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+2.2%vsKOSPI-1.5%) | 디커플링모멘텀",
-      "latest_price": 0,
-      "latest_at": "2026-12-15T00:05:24.664646"
-    },
-    {
-      "stock_code": "047050",
-      "stock_name": "포스코인터내셔널",
-      "market": "KOSPI",
-      "sector": "무역회사와판매업체",
-      "signal_count": 43,
-      "buy_count": 43,
-      "sell_count": 0,
-      "avg_confidence": 0.5833000000000005,
-      "strategies": [
-        "RSI+MACD(swing)"
-      ],
-      "latest_reason": "RSI모멘텀(64) | 거래량2.3x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+0.9%vsKOSPI-1.5%)",
-      "latest_price": 0,
-      "latest_at": "2026-12-15T00:05:24.664666"
     },
     {
       "stock_code": "161390",
@@ -150,6 +150,38 @@
   "by_niche": {
     "시장분석": [
       {
+        "stock_code": "018260",
+        "stock_name": "삼성에스디에스",
+        "market": "KOSPI",
+        "sector": "",
+        "signal_count": 56,
+        "buy_count": 56,
+        "sell_count": 0,
+        "avg_confidence": 0.966700000000001,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "RSI모멘텀(64) | MA정배열 | 캔들도지 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+1.4%vsKOSPI-0.1%)",
+        "latest_price": 0,
+        "latest_at": "2026-12-22T00:05:33.035635"
+      },
+      {
+        "stock_code": "005380",
+        "stock_name": "현대차",
+        "market": "KOSPI",
+        "sector": "자동차",
+        "signal_count": 55,
+        "buy_count": 55,
+        "sell_count": 0,
+        "avg_confidence": 1.0,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(68) | 거래량3.2x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+14.4%vsKOSPI-0.1%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-12-22T00:05:33.035607"
+      },
+      {
         "stock_code": "010950",
         "stock_name": "S-Oil",
         "market": "KOSPI",
@@ -164,22 +196,6 @@
         "latest_reason": "RSI반등(36) | RSI sweet(36) | 거래량2.2x | MA정배열 | EMA20하방 | 주봉데드크로스(-1.5) | 주봉RSI과매도(22) | 주봉MA20아래 | 상대강도(+0.8%vsKOSPI-2.7%)",
         "latest_price": 0,
         "latest_at": "2026-12-16T00:05:22.946204"
-      },
-      {
-        "stock_code": "012330",
-        "stock_name": "현대모비스",
-        "market": "KOSPI",
-        "sector": "자동차부품",
-        "signal_count": 52,
-        "buy_count": 52,
-        "sell_count": 0,
-        "avg_confidence": 0.6346423076923073,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "MACD히스토그램↑ | RSI모멘텀(62) | 거래량2.2x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+2.2%vsKOSPI-1.5%) | 디커플링모멘텀",
-        "latest_price": 0,
-        "latest_at": "2026-12-15T00:05:24.664646"
       },
       {
         "stock_code": "051910",
@@ -204,32 +220,16 @@
         "stock_name": "레인보우로보틱스",
         "market": "KOSPI",
         "sector": "기계",
-        "signal_count": 493,
-        "buy_count": 493,
+        "signal_count": 495,
+        "buy_count": 495,
         "sell_count": 0,
-        "avg_confidence": 0.7919073022312341,
+        "avg_confidence": 0.7738890909090904,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | RSI모멘텀(64) | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+0.7%vsKOSPI-1.5%) | 디커플링모멘텀",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(69) | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+8.0%vsKOSPI-2.7%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-12-15T00:05:24.664619"
-      },
-      {
-        "stock_code": "377300",
-        "stock_name": "카카오페이",
-        "market": "KOSPI",
-        "sector": "IT서비스",
-        "signal_count": 419,
-        "buy_count": 419,
-        "sell_count": 0,
-        "avg_confidence": 0.8636171837708824,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.3x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+9.6%vsKOSPI-1.5%) | 디커플링모멘텀",
-        "latest_price": 0,
-        "latest_at": "2026-12-15T00:05:24.664657"
+        "latest_at": "2026-12-16T00:05:22.946165"
       },
       {
         "stock_code": "042700",
@@ -248,20 +248,20 @@
         "latest_at": "2026-12-16T00:05:22.946214"
       },
       {
-        "stock_code": "047050",
-        "stock_name": "포스코인터내셔널",
+        "stock_code": "377300",
+        "stock_name": "카카오페이",
         "market": "KOSPI",
-        "sector": "무역회사와판매업체",
-        "signal_count": 43,
-        "buy_count": 43,
+        "sector": "IT서비스",
+        "signal_count": 56,
+        "buy_count": 56,
         "sell_count": 0,
-        "avg_confidence": 0.5833000000000005,
+        "avg_confidence": 0.9531250000000008,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "RSI모멘텀(64) | 거래량2.3x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+0.9%vsKOSPI-1.5%)",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(65) | 거래량3.8x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+2.5%vsKOSPI-2.7%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-12-15T00:05:24.664666"
+        "latest_at": "2026-12-16T00:05:22.946191"
       },
       {
         "stock_code": "161390",
@@ -286,32 +286,16 @@
         "stock_name": "레인보우로보틱스",
         "market": "KOSPI",
         "sector": "기계",
-        "signal_count": 493,
-        "buy_count": 493,
+        "signal_count": 495,
+        "buy_count": 495,
         "sell_count": 0,
-        "avg_confidence": 0.7919073022312341,
+        "avg_confidence": 0.7738890909090904,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | RSI모멘텀(64) | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+0.7%vsKOSPI-1.5%) | 디커플링모멘텀",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(69) | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+8.0%vsKOSPI-2.7%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-12-15T00:05:24.664619"
-      },
-      {
-        "stock_code": "377300",
-        "stock_name": "카카오페이",
-        "market": "KOSPI",
-        "sector": "IT서비스",
-        "signal_count": 419,
-        "buy_count": 419,
-        "sell_count": 0,
-        "avg_confidence": 0.8636171837708824,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.3x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+9.6%vsKOSPI-1.5%) | 디커플링모멘텀",
-        "latest_price": 0,
-        "latest_at": "2026-12-15T00:05:24.664657"
+        "latest_at": "2026-12-16T00:05:22.946165"
       },
       {
         "stock_code": "042700",
@@ -330,6 +314,54 @@
         "latest_at": "2026-12-16T00:05:22.946214"
       },
       {
+        "stock_code": "018260",
+        "stock_name": "삼성에스디에스",
+        "market": "KOSPI",
+        "sector": "",
+        "signal_count": 56,
+        "buy_count": 56,
+        "sell_count": 0,
+        "avg_confidence": 0.966700000000001,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "RSI모멘텀(64) | MA정배열 | 캔들도지 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+1.4%vsKOSPI-0.1%)",
+        "latest_price": 0,
+        "latest_at": "2026-12-22T00:05:33.035635"
+      },
+      {
+        "stock_code": "377300",
+        "stock_name": "카카오페이",
+        "market": "KOSPI",
+        "sector": "IT서비스",
+        "signal_count": 56,
+        "buy_count": 56,
+        "sell_count": 0,
+        "avg_confidence": 0.9531250000000008,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(65) | 거래량3.8x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+2.5%vsKOSPI-2.7%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-12-16T00:05:22.946191"
+      },
+      {
+        "stock_code": "005380",
+        "stock_name": "현대차",
+        "market": "KOSPI",
+        "sector": "자동차",
+        "signal_count": 55,
+        "buy_count": 55,
+        "sell_count": 0,
+        "avg_confidence": 1.0,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(68) | 거래량3.2x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+14.4%vsKOSPI-0.1%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-12-22T00:05:33.035607"
+      },
+      {
         "stock_code": "010950",
         "stock_name": "S-Oil",
         "market": "KOSPI",
@@ -344,38 +376,6 @@
         "latest_reason": "RSI반등(36) | RSI sweet(36) | 거래량2.2x | MA정배열 | EMA20하방 | 주봉데드크로스(-1.5) | 주봉RSI과매도(22) | 주봉MA20아래 | 상대강도(+0.8%vsKOSPI-2.7%)",
         "latest_price": 0,
         "latest_at": "2026-12-16T00:05:22.946204"
-      },
-      {
-        "stock_code": "012330",
-        "stock_name": "현대모비스",
-        "market": "KOSPI",
-        "sector": "자동차부품",
-        "signal_count": 52,
-        "buy_count": 52,
-        "sell_count": 0,
-        "avg_confidence": 0.6346423076923073,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "MACD히스토그램↑ | RSI모멘텀(62) | 거래량2.2x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+2.2%vsKOSPI-1.5%) | 디커플링모멘텀",
-        "latest_price": 0,
-        "latest_at": "2026-12-15T00:05:24.664646"
-      },
-      {
-        "stock_code": "047050",
-        "stock_name": "포스코인터내셔널",
-        "market": "KOSPI",
-        "sector": "무역회사와판매업체",
-        "signal_count": 43,
-        "buy_count": 43,
-        "sell_count": 0,
-        "avg_confidence": 0.5833000000000005,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "RSI모멘텀(64) | 거래량2.3x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+0.9%vsKOSPI-1.5%)",
-        "latest_price": 0,
-        "latest_at": "2026-12-15T00:05:24.664666"
       },
       {
         "stock_code": "161390",
@@ -416,32 +416,16 @@
         "stock_name": "레인보우로보틱스",
         "market": "KOSPI",
         "sector": "기계",
-        "signal_count": 493,
-        "buy_count": 493,
+        "signal_count": 495,
+        "buy_count": 495,
         "sell_count": 0,
-        "avg_confidence": 0.7919073022312341,
+        "avg_confidence": 0.7738890909090904,
         "strategies": [
           "RSI+MACD(swing)"
         ],
-        "latest_reason": "2일연속상승 | RSI모멘텀(64) | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+0.7%vsKOSPI-1.5%) | 디커플링모멘텀",
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(69) | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+8.0%vsKOSPI-2.7%) | 디커플링모멘텀",
         "latest_price": 0,
-        "latest_at": "2026-12-15T00:05:24.664619"
-      },
-      {
-        "stock_code": "377300",
-        "stock_name": "카카오페이",
-        "market": "KOSPI",
-        "sector": "IT서비스",
-        "signal_count": 419,
-        "buy_count": 419,
-        "sell_count": 0,
-        "avg_confidence": 0.8636171837708824,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "MACD히스토그램↑ | RSI모멘텀(61) | 거래량2.3x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+9.6%vsKOSPI-1.5%) | 디커플링모멘텀",
-        "latest_price": 0,
-        "latest_at": "2026-12-15T00:05:24.664657"
+        "latest_at": "2026-12-16T00:05:22.946165"
       },
       {
         "stock_code": "042700",
@@ -460,6 +444,54 @@
         "latest_at": "2026-12-16T00:05:22.946214"
       },
       {
+        "stock_code": "018260",
+        "stock_name": "삼성에스디에스",
+        "market": "KOSPI",
+        "sector": "",
+        "signal_count": 56,
+        "buy_count": 56,
+        "sell_count": 0,
+        "avg_confidence": 0.966700000000001,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "RSI모멘텀(64) | MA정배열 | 캔들도지 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+1.4%vsKOSPI-0.1%)",
+        "latest_price": 0,
+        "latest_at": "2026-12-22T00:05:33.035635"
+      },
+      {
+        "stock_code": "377300",
+        "stock_name": "카카오페이",
+        "market": "KOSPI",
+        "sector": "IT서비스",
+        "signal_count": 56,
+        "buy_count": 56,
+        "sell_count": 0,
+        "avg_confidence": 0.9531250000000008,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(65) | 거래량3.8x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+2.5%vsKOSPI-2.7%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-12-16T00:05:22.946191"
+      },
+      {
+        "stock_code": "005380",
+        "stock_name": "현대차",
+        "market": "KOSPI",
+        "sector": "자동차",
+        "signal_count": 55,
+        "buy_count": 55,
+        "sell_count": 0,
+        "avg_confidence": 1.0,
+        "strategies": [
+          "RSI+MACD(swing)"
+        ],
+        "latest_reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(68) | 거래량3.2x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+14.4%vsKOSPI-0.1%) | 디커플링모멘텀",
+        "latest_price": 0,
+        "latest_at": "2026-12-22T00:05:33.035607"
+      },
+      {
         "stock_code": "010950",
         "stock_name": "S-Oil",
         "market": "KOSPI",
@@ -474,38 +506,6 @@
         "latest_reason": "RSI반등(36) | RSI sweet(36) | 거래량2.2x | MA정배열 | EMA20하방 | 주봉데드크로스(-1.5) | 주봉RSI과매도(22) | 주봉MA20아래 | 상대강도(+0.8%vsKOSPI-2.7%)",
         "latest_price": 0,
         "latest_at": "2026-12-16T00:05:22.946204"
-      },
-      {
-        "stock_code": "012330",
-        "stock_name": "현대모비스",
-        "market": "KOSPI",
-        "sector": "자동차부품",
-        "signal_count": 52,
-        "buy_count": 52,
-        "sell_count": 0,
-        "avg_confidence": 0.6346423076923073,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "MACD히스토그램↑ | RSI모멘텀(62) | 거래량2.2x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+2.2%vsKOSPI-1.5%) | 디커플링모멘텀",
-        "latest_price": 0,
-        "latest_at": "2026-12-15T00:05:24.664646"
-      },
-      {
-        "stock_code": "047050",
-        "stock_name": "포스코인터내셔널",
-        "market": "KOSPI",
-        "sector": "무역회사와판매업체",
-        "signal_count": 43,
-        "buy_count": 43,
-        "sell_count": 0,
-        "avg_confidence": 0.5833000000000005,
-        "strategies": [
-          "RSI+MACD(swing)"
-        ],
-        "latest_reason": "RSI모멘텀(64) | 거래량2.3x | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20위 | 상대강도(+0.9%vsKOSPI-1.5%)",
-        "latest_price": 0,
-        "latest_at": "2026-12-15T00:05:24.664666"
       },
       {
         "stock_code": "161390",

@@ -1,60 +1,60 @@
 {
-  "exported_at": "2026-12-21T07:00:00.697422+00:00",
+  "exported_at": "2026-12-22T07:00:00.695448+00:00",
   "holdings": [
     {
       "stock_code": "JPM",
       "stock_name": "JPM",
       "quantity": 1,
       "avg_price": 293.78,
-      "current_price": 304.515,
-      "unrealized_pnl": 10.74,
-      "unrealized_pnl_rate": 3.6541,
+      "current_price": 305.92,
+      "unrealized_pnl": 12.14,
+      "unrealized_pnl_rate": 4.1323,
       "strategy": "US_SWING",
       "entry_date": "2026-12-15T14:52:17.252962"
-    },
-    {
-      "stock_code": "XOM",
-      "stock_name": "XOM",
-      "quantity": 2,
-      "avg_price": 151.06,
-      "current_price": 154.35,
-      "unrealized_pnl": 6.58,
-      "unrealized_pnl_rate": 2.1779,
-      "strategy": "US_SWING",
-      "entry_date": "2026-12-14T17:02:17.195227"
     },
     {
       "stock_code": "AAPL",
       "stock_name": "AAPL",
       "quantity": 1,
       "avg_price": 330.79,
-      "current_price": 337.22,
-      "unrealized_pnl": 6.43,
-      "unrealized_pnl_rate": 1.9438,
+      "current_price": 342.0,
+      "unrealized_pnl": 11.21,
+      "unrealized_pnl_rate": 3.3889,
       "strategy": "US_SWING",
       "entry_date": "2026-12-15T14:56:13.871898"
-    },
-    {
-      "stock_code": "JNJ",
-      "stock_name": "JNJ",
-      "quantity": 1,
-      "avg_price": 251.96,
-      "current_price": 254.23,
-      "unrealized_pnl": 2.27,
-      "unrealized_pnl_rate": 0.9009,
-      "strategy": "US_SWING",
-      "entry_date": "2026-12-17T14:35:14.773743"
     },
     {
       "stock_code": "AMZN",
       "stock_name": "AMZN",
       "quantity": 1,
       "avg_price": 261.98,
-      "current_price": 264.269,
-      "unrealized_pnl": 2.29,
-      "unrealized_pnl_rate": 0.8737,
+      "current_price": 269.5975,
+      "unrealized_pnl": 7.62,
+      "unrealized_pnl_rate": 2.9077,
       "strategy": "US_SWING",
       "entry_date": "2026-12-18T15:04:18.051044"
+    },
+    {
+      "stock_code": "JNJ",
+      "stock_name": "JNJ",
+      "quantity": 1,
+      "avg_price": 251.96,
+      "current_price": 254.295,
+      "unrealized_pnl": 2.33,
+      "unrealized_pnl_rate": 0.9267,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-17T14:35:14.773743"
+    },
+    {
+      "stock_code": "TSLA",
+      "stock_name": "TSLA",
+      "quantity": 1,
+      "avg_price": 402.31,
+      "current_price": 391.885,
+      "unrealized_pnl": -10.43,
+      "unrealized_pnl_rate": -2.5913,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-21T14:35:15.459140"
     }
   ]
 }
