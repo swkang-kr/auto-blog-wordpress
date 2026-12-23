@@ -1,6 +1,42 @@
 {
-  "exported_at": "2026-12-22T07:00:00.710711+00:00",
+  "exported_at": "2026-12-23T07:00:00.719709+00:00",
   "trades": [
+    {
+      "stock_code": "JPM",
+      "stock_name": "JPM",
+      "side": "buy",
+      "quantity": 1,
+      "price": 305.25,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(42.0) | MACD골든크로스 [us_pre_qty=0]",
+      "filled_at": "2026-12-22T14:35:17"
+    },
+    {
+      "stock_code": "JPM",
+      "stock_name": "JPM",
+      "side": "sell",
+      "quantity": 1,
+      "price": 305.69,
+      "pnl": 11.91,
+      "pnl_rate": 4.0541,
+      "strategy": "US_SWING",
+      "reason": "us_swing_time_exit",
+      "filled_at": "2026-12-22T14:30:19"
+    },
+    {
+      "stock_code": "AAPL",
+      "stock_name": "AAPL",
+      "side": "sell",
+      "quantity": 1,
+      "price": 344.99,
+      "pnl": 14.2,
+      "pnl_rate": 4.2928,
+      "strategy": "US_SWING",
+      "reason": "us_swing_time_exit",
+      "filled_at": "2026-12-22T14:30:15"
+    },
     {
       "stock_code": "TSLA",
       "stock_name": "TSLA",
@@ -84,66 +120,6 @@
       "strategy": "US_SWING",
       "reason": "RSI적정(47.4) | MACD골든크로스 [us_pre_qty=0]",
       "filled_at": "2026-12-16T14:35:17"
-    },
-    {
-      "stock_code": "NVDA",
-      "stock_name": "NVDA",
-      "side": "sell",
-      "quantity": 3,
-      "price": 121.44,
-      "pnl": -32.04,
-      "pnl_rate": -8.0836,
-      "strategy": "US_SWING",
-      "reason": "us_swing_stop_loss",
-      "filled_at": "2026-12-15T15:12:15"
-    },
-    {
-      "stock_code": "AAPL",
-      "stock_name": "AAPL",
-      "side": "buy",
-      "quantity": 1,
-      "price": 330.79,
-      "pnl": null,
-      "pnl_rate": null,
-      "strategy": "US_SWING",
-      "reason": "RSI적정(34.9) | RSI과매도 | BB하단근접 [us_pre_qty=0]",
-      "filled_at": "2026-12-15T14:56:17"
-    },
-    {
-      "stock_code": "JPM",
-      "stock_name": "JPM",
-      "side": "buy",
-      "quantity": 1,
-      "price": 293.78,
-      "pnl": null,
-      "pnl_rate": null,
-      "strategy": "US_SWING",
-      "reason": "RSI적정(25.2) | RSI과매도 | BB하단근접 [us_pre_qty=0]",
-      "filled_at": "2026-12-15T14:52:20"
-    },
-    {
-      "stock_code": "JPM",
-      "stock_name": "JPM",
-      "side": "sell",
-      "quantity": 1,
-      "price": 292.67,
-      "pnl": -15.03,
-      "pnl_rate": -4.8846,
-      "strategy": "US_SWING",
-      "reason": "us_swing_time_exit",
-      "filled_at": "2026-12-15T14:30:19"
-    },
-    {
-      "stock_code": "AMZN",
-      "stock_name": "AMZN",
-      "side": "sell",
-      "quantity": 1,
-      "price": 259.31,
-      "pnl": -0.58,
-      "pnl_rate": -0.2232,
-      "strategy": "US_SWING",
-      "reason": "us_swing_time_exit",
-      "filled_at": "2026-12-15T14:30:15"
     }
   ]
 }

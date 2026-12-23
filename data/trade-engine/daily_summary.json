@@ -1,7 +1,16 @@
 {
-  "exported_at": "2026-12-22T07:00:00.654461+00:00",
+  "exported_at": "2026-12-23T07:00:00.659902+00:00",
   "period": "30d",
   "daily_performance": [
+    {
+      "date": "20261223",
+      "pnl": 0,
+      "pnl_rate": 0,
+      "trade_count": 0,
+      "win_count": 0,
+      "sharpe": -1.398048,
+      "mdd": -18.0041
+    },
     {
       "date": "20261222",
       "pnl": 0,
@@ -261,15 +270,6 @@
       "trade_count": 0,
       "win_count": 0,
       "sharpe": 2.818758,
-      "mdd": -4.9839
-    },
-    {
-      "date": "20261111",
-      "pnl": 0,
-      "pnl_rate": 0,
-      "trade_count": 0,
-      "win_count": 0,
-      "sharpe": 2.831193,
       "mdd": -4.9839
     }
   ],

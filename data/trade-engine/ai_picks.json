@@ -1,48 +1,62 @@
 {
-  "exported_at": "2026-12-22T07:00:01.197211+00:00",
-  "total_candidates": 4,
-  "total_holdings": 5,
+  "exported_at": "2026-12-23T07:00:01.155696+00:00",
+  "total_candidates": 5,
+  "total_holdings": 4,
   "candidates": [
     {
-      "stock_code": "277810",
-      "stock_name": "레인보우로보틱스",
-      "sector": "기계",
-      "signal_count": 11,
-      "avg_confidence": 0.8333000000000002,
-      "strategies": [
-        "RSI+MACD(swing)"
-      ],
-      "reason": "RSI모멘텀(56) | MA정배열 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+3.2%vsKOSPI-1.3%)",
-      "price_at_signal": 0,
-      "signal_time": "2026-12-22T00:50:16.943137",
-      "status": "매수 시그널"
-    },
-    {
-      "stock_code": "018260",
-      "stock_name": "삼성에스디에스",
-      "sector": "",
-      "signal_count": 10,
-      "avg_confidence": 0.9667,
-      "strategies": [
-        "RSI+MACD(swing)"
-      ],
-      "reason": "RSI모멘텀(64) | MA정배열 | 캔들도지 | 주봉골든크로스 | 주봉MA20위 | 상대강도(+1.4%vsKOSPI-1.3%)",
-      "price_at_signal": 0,
-      "signal_time": "2026-12-22T00:51:19.023059",
-      "status": "매수 시그널"
-    },
-    {
-      "stock_code": "005380",
-      "stock_name": "현대차",
-      "sector": "자동차",
+      "stock_code": "047810",
+      "stock_name": "한국항공우주",
+      "sector": "우주항공과국방",
       "signal_count": 9,
+      "avg_confidence": 0.5,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "reason": "2일연속상승 | RSI모멘텀(54) | 거래량2.3x | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+6.3%vsKOSPI+2.2%) | 디커플링모멘텀",
+      "price_at_signal": 0,
+      "signal_time": "2026-12-23T00:51:15.816744",
+      "status": "매수 시그널"
+    },
+    {
+      "stock_code": "012450",
+      "stock_name": "한화에어로스페이스",
+      "sector": "우주항공과국방",
+      "signal_count": 7,
+      "avg_confidence": 0.5,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(56) | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.7%vsKOSPI+2.2%) | 디커플링모멘텀",
+      "price_at_signal": 0,
+      "signal_time": "2026-12-23T00:51:15.816739",
+      "status": "매수 시그널"
+    },
+    {
+      "stock_code": "307950",
+      "stock_name": "현대오토에버",
+      "sector": "",
+      "signal_count": 7,
+      "avg_confidence": 0.6666999999999998,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "reason": "MACD히스토그램↑ | MA정배열 | 주봉골든크로스 | 주봉MA20위",
+      "price_at_signal": 0,
+      "signal_time": "2026-12-23T00:51:15.816733",
+      "status": "매수 시그널"
+    },
+    {
+      "stock_code": "086280",
+      "stock_name": "현대글로비스",
+      "sector": "",
+      "signal_count": 7,
       "avg_confidence": 1.0,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(68) | 거래량3.2x | 거래량3x+ | MA정배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+14.4%vsKOSPI-1.3%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(66) | MA정배열 | 주봉골든크로스 | 주봉MA20위",
       "price_at_signal": 0,
-      "signal_time": "2026-12-22T00:51:19.023036",
+      "signal_time": "2026-12-23T00:51:15.816717",
       "status": "매수 시그널"
     },
     {
@@ -60,24 +74,6 @@
   ],
   "holdings": [
     {
-      "stock_code": "JPM",
-      "stock_name": "JPM",
-      "quantity": 1,
-      "avg_price": 293.78,
-      "strategy": "US_SWING",
-      "entry_date": "2026-12-15",
-      "status": "보유 중"
-    },
-    {
-      "stock_code": "AAPL",
-      "stock_name": "AAPL",
-      "quantity": 1,
-      "avg_price": 330.79,
-      "strategy": "US_SWING",
-      "entry_date": "2026-12-15",
-      "status": "보유 중"
-    },
-    {
       "stock_code": "AMZN",
       "stock_name": "AMZN",
       "quantity": 1,
@@ -93,6 +89,15 @@
       "avg_price": 251.96,
       "strategy": "US_SWING",
       "entry_date": "2026-12-17",
+      "status": "보유 중"
+    },
+    {
+      "stock_code": "JPM",
+      "stock_name": "JPM",
+      "quantity": 1,
+      "avg_price": 305.25,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-22",
       "status": "보유 중"
     },
     {
