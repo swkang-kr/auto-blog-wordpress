@@ -1,62 +1,48 @@
 {
-  "exported_at": "2026-12-23T07:00:01.155696+00:00",
-  "total_candidates": 5,
-  "total_holdings": 4,
+  "exported_at": "2026-12-24T07:00:01.166718+00:00",
+  "total_candidates": 4,
+  "total_holdings": 5,
   "candidates": [
+    {
+      "stock_code": "034020",
+      "stock_name": "두산에너빌리티",
+      "sector": "기계",
+      "signal_count": 10,
+      "avg_confidence": 0.75,
+      "strategies": [
+        "RSI+MACD(swing)"
+      ],
+      "reason": "MACD히스토그램↑ | RSI모멘텀(63) | 거래량2.0x | MA정배열 | 주봉데드크로스(-1.5) | 주봉RSI과매도(28) | 주봉MA20아래 | 상대강도(+7.3%vsKOSPI+0.6%) | 디커플링모멘텀",
+      "price_at_signal": 0,
+      "signal_time": "2026-12-24T00:51:17.292273",
+      "status": "매수 시그널"
+    },
     {
       "stock_code": "047810",
       "stock_name": "한국항공우주",
       "sector": "우주항공과국방",
-      "signal_count": 9,
-      "avg_confidence": 0.5,
+      "signal_count": 10,
+      "avg_confidence": 0.8333000000000002,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "reason": "2일연속상승 | RSI모멘텀(54) | 거래량2.3x | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+6.3%vsKOSPI+2.2%) | 디커플링모멘텀",
+      "reason": "2일연속상승 | MACD골든크로스 | RSI모멘텀(58) | 거래량2.2x | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+2.7%vsKOSPI+0.6%) | 디커플링모멘텀",
       "price_at_signal": 0,
-      "signal_time": "2026-12-23T00:51:15.816744",
+      "signal_time": "2026-12-24T00:51:17.292263",
       "status": "매수 시그널"
     },
     {
-      "stock_code": "012450",
-      "stock_name": "한화에어로스페이스",
-      "sector": "우주항공과국방",
-      "signal_count": 7,
-      "avg_confidence": 0.5,
-      "strategies": [
-        "RSI+MACD(swing)"
-      ],
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(56) | MA역배열 | 주봉데드크로스(-1.5) | 주봉MA20아래 | 상대강도(+3.7%vsKOSPI+2.2%) | 디커플링모멘텀",
-      "price_at_signal": 0,
-      "signal_time": "2026-12-23T00:51:15.816739",
-      "status": "매수 시그널"
-    },
-    {
-      "stock_code": "307950",
-      "stock_name": "현대오토에버",
+      "stock_code": "052690",
+      "stock_name": "한전기술",
       "sector": "",
-      "signal_count": 7,
-      "avg_confidence": 0.6666999999999998,
-      "strategies": [
-        "RSI+MACD(swing)"
-      ],
-      "reason": "MACD히스토그램↑ | MA정배열 | 주봉골든크로스 | 주봉MA20위",
-      "price_at_signal": 0,
-      "signal_time": "2026-12-23T00:51:15.816733",
-      "status": "매수 시그널"
-    },
-    {
-      "stock_code": "086280",
-      "stock_name": "현대글로비스",
-      "sector": "",
-      "signal_count": 7,
+      "signal_count": 10,
       "avg_confidence": 1.0,
       "strategies": [
         "RSI+MACD(swing)"
       ],
-      "reason": "2일연속상승 | MACD히스토그램↑ | RSI모멘텀(66) | MA정배열 | 주봉골든크로스 | 주봉MA20위",
+      "reason": "MACD히스토그램↑ | RSI모멘텀(60) | 거래량2.7x | MA정배열 | 캔들상승장악형(강) | 주봉데드크로스(-1.5) | 주봉RSI과매도(25) | 주봉MA20아래 | 상대강도(+10.1%vsKOSPI+0.6%) | 디커플링모멘텀",
       "price_at_signal": 0,
-      "signal_time": "2026-12-23T00:51:15.816717",
+      "signal_time": "2026-12-24T00:51:17.292238",
       "status": "매수 시그널"
     },
     {
@@ -107,6 +93,15 @@
       "avg_price": 402.31,
       "strategy": "US_SWING",
       "entry_date": "2026-12-21",
+      "status": "보유 중"
+    },
+    {
+      "stock_code": "V",
+      "stock_name": "V",
+      "quantity": 1,
+      "avg_price": 441.01,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-23",
       "status": "보유 중"
     }
   ]

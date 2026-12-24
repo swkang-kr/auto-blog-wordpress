@@ -1,6 +1,18 @@
 {
-  "exported_at": "2026-12-23T07:00:00.719709+00:00",
+  "exported_at": "2026-12-24T07:00:00.707006+00:00",
   "trades": [
+    {
+      "stock_code": "V",
+      "stock_name": "V",
+      "side": "buy",
+      "quantity": 1,
+      "price": 441.01,
+      "pnl": null,
+      "pnl_rate": null,
+      "strategy": "US_SWING",
+      "reason": "RSI적정(63.1) | MACD골든크로스 [us_pre_qty=0]",
+      "filled_at": "2026-12-23T14:35:17"
+    },
     {
       "stock_code": "JPM",
       "stock_name": "JPM",
@@ -108,18 +120,6 @@
       "strategy": "US_SWING",
       "reason": "us_swing_time_exit",
       "filled_at": "2026-12-17T14:30:15"
-    },
-    {
-      "stock_code": "AMD",
-      "stock_name": "AMD",
-      "side": "buy",
-      "quantity": 1,
-      "price": 439.88,
-      "pnl": null,
-      "pnl_rate": null,
-      "strategy": "US_SWING",
-      "reason": "RSI적정(47.4) | MACD골든크로스 [us_pre_qty=0]",
-      "filled_at": "2026-12-16T14:35:17"
     }
   ]
 }
