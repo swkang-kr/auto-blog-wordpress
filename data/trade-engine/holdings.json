@@ -1,36 +1,25 @@
 {
-  "exported_at": "2026-12-24T07:00:00.693859+00:00",
+  "exported_at": "2026-12-25T07:00:00.709446+00:00",
   "holdings": [
     {
       "stock_code": "AMZN",
       "stock_name": "AMZN",
       "quantity": 1,
       "avg_price": 261.98,
-      "current_price": 273.18,
-      "unrealized_pnl": 11.2,
-      "unrealized_pnl_rate": 4.2751,
+      "current_price": 274.235,
+      "unrealized_pnl": 12.25,
+      "unrealized_pnl_rate": 4.6778,
       "strategy": "US_SWING",
       "entry_date": "2026-12-18T15:04:18.051044"
-    },
-    {
-      "stock_code": "JNJ",
-      "stock_name": "JNJ",
-      "quantity": 1,
-      "avg_price": 251.96,
-      "current_price": 256.08,
-      "unrealized_pnl": 4.12,
-      "unrealized_pnl_rate": 1.6352,
-      "strategy": "US_SWING",
-      "entry_date": "2026-12-17T14:35:14.773743"
     },
     {
       "stock_code": "JPM",
       "stock_name": "JPM",
       "quantity": 1,
       "avg_price": 305.25,
-      "current_price": 308.62,
-      "unrealized_pnl": 3.37,
-      "unrealized_pnl_rate": 1.104,
+      "current_price": 311.5,
+      "unrealized_pnl": 6.25,
+      "unrealized_pnl_rate": 2.0475,
       "strategy": "US_SWING",
       "entry_date": "2026-12-22T14:35:14.101280"
     },
@@ -39,20 +28,31 @@
       "stock_name": "V",
       "quantity": 1,
       "avg_price": 441.01,
-      "current_price": 440.385,
-      "unrealized_pnl": -0.63,
-      "unrealized_pnl_rate": -0.1417,
+      "current_price": 447.04,
+      "unrealized_pnl": 6.03,
+      "unrealized_pnl_rate": 1.3673,
       "strategy": "US_SWING",
       "entry_date": "2026-12-23T14:35:14.300709"
+    },
+    {
+      "stock_code": "AAPL",
+      "stock_name": "AAPL",
+      "quantity": 1,
+      "avg_price": 342.845,
+      "current_price": 345.58,
+      "unrealized_pnl": 2.73,
+      "unrealized_pnl_rate": 0.7977,
+      "strategy": "US_SWING",
+      "entry_date": "2026-12-24T14:35:15.219511"
     },
     {
       "stock_code": "TSLA",
       "stock_name": "TSLA",
       "quantity": 1,
       "avg_price": 402.31,
-      "current_price": 394.01,
-      "unrealized_pnl": -8.3,
-      "unrealized_pnl_rate": -2.0631,
+      "current_price": 393.58,
+      "unrealized_pnl": -8.73,
+      "unrealized_pnl_rate": -2.17,
       "strategy": "US_SWING",
       "entry_date": "2026-12-21T14:35:15.459140"
     }
